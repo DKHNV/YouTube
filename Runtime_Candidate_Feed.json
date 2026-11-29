@@ -29,17 +29,17 @@
       "suffix": "youtube.com"
     },
     {
-      "active_cycles": 1259,
+      "active_cycles": 1261,
       "candidate_id": "4484bf82a6d6dda92e8f2ea93f4b213bbc2badebbbcf1eec9d70e97c6fe36439",
       "current_presence": true,
-      "current_routing_status": "expired",
+      "current_routing_status": "grace",
       "first_observed": "2026-08-25T08:28:58Z",
       "hostname": "i.ytimg.com",
       "id_version": 1,
-      "last_external_at": "2026-11-28T23:40:25Z",
-      "last_observed": "2026-11-28T23:45:20Z",
-      "observation_count": 2136,
-      "presence_cycles": 26264,
+      "last_external_at": "2026-11-29T09:51:48Z",
+      "last_observed": "2026-11-29T09:52:30Z",
+      "observation_count": 2150,
+      "presence_cycles": 26335,
       "reactivation_count": 22,
       "seen_dates": [
         "2026-08-25",
@@ -137,7 +137,8 @@
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "ytimg.com"
@@ -1524,25 +1525,26 @@
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 73,
+      "active_cycles": 78,
       "candidate_id": "583aa376e2c16cc66d1e306dc076384f9143d1abe5c638dfa4504e96ed05bd7a",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "expired",
       "first_observed": "2026-09-16T21:12:15Z",
       "hostname": "r5---sn-ixh7rn76.googlevideo.com",
       "id_version": 1,
-      "last_external_at": "2026-11-27T15:50:02Z",
-      "last_observed": "2026-11-27T15:54:13Z",
-      "observation_count": 10,
-      "presence_cycles": 2781,
-      "reactivation_count": 5,
+      "last_external_at": "2026-11-29T09:07:21Z",
+      "last_observed": "2026-11-29T09:11:40Z",
+      "observation_count": 11,
+      "presence_cycles": 2791,
+      "reactivation_count": 6,
       "seen_dates": [
         "2026-09-16",
         "2026-09-29",
         "2026-11-01",
         "2026-11-09",
         "2026-11-23",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
@@ -1593,17 +1595,17 @@
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 4232,
+      "active_cycles": 4253,
       "candidate_id": "c0b8bbbe223906d32753bfc2081f49fdab5325c20228389e9860427cf3477ce8",
       "current_presence": true,
-      "current_routing_status": "grace",
+      "current_routing_status": "active",
       "first_observed": "2026-08-25T08:28:58Z",
       "hostname": "redirector.googlevideo.com",
       "id_version": 1,
-      "last_external_at": "2026-11-29T03:07:01Z",
-      "last_observed": "2026-11-29T03:09:19Z",
-      "observation_count": 4163,
-      "presence_cycles": 25104,
+      "last_external_at": "2026-11-29T09:54:01Z",
+      "last_observed": "2026-11-29T09:57:30Z",
+      "observation_count": 4200,
+      "presence_cycles": 25175,
       "reactivation_count": 39,
       "seen_dates": [
         "2026-08-24",
@@ -2086,7 +2088,7 @@
       "last_external_at": "2026-11-28T17:46:21Z",
       "last_observed": "2026-11-28T17:48:30Z",
       "observation_count": 9,
-      "presence_cycles": 2575,
+      "presence_cycles": 2646,
       "reactivation_count": 5,
       "seen_dates": [
         "2026-10-27",
@@ -2140,7 +2142,7 @@
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 38,
+      "active_cycles": 41,
       "candidate_id": "40e5d6ac6012b3a3245fa36444231b108478e24ceeff05b4ddd3645f1d25432f",
       "current_presence": true,
       "current_routing_status": "expired",
@@ -2150,7 +2152,7 @@
       "last_external_at": "2026-11-28T23:02:53Z",
       "last_observed": "2026-11-28T23:09:50Z",
       "observation_count": 4,
-      "presence_cycles": 810,
+      "presence_cycles": 881,
       "reactivation_count": 2,
       "seen_dates": [
         "2026-09-12",
@@ -2161,41 +2163,43 @@
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 22,
+      "active_cycles": 26,
       "candidate_id": "c93786ba28b01b2301e8b862bcd30093bd2644fe6346d5f5dc656fe381feee5d",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "active",
       "first_observed": "2026-10-04T08:36:58Z",
       "hostname": "rr1---sn-5hne6nsy.googlevideo.com",
       "id_version": 1,
-      "last_external_at": "2026-11-17T14:49:53Z",
-      "last_observed": "2026-11-17T15:10:19Z",
-      "observation_count": 3,
-      "presence_cycles": 1048,
-      "reactivation_count": 1,
+      "last_external_at": "2026-11-29T09:40:15Z",
+      "last_observed": "2026-11-29T09:42:10Z",
+      "observation_count": 4,
+      "presence_cycles": 1052,
+      "reactivation_count": 2,
       "seen_dates": [
         "2026-10-04",
-        "2026-11-17"
+        "2026-11-17",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 24,
+      "active_cycles": 28,
       "candidate_id": "fd1698ad23d4e053ba7bb0a8a54c22307d5adeb20b95e45136d7a68a407bf614",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "active",
       "first_observed": "2026-10-28T13:57:54Z",
       "hostname": "rr1---sn-5hne6nsz.googlevideo.com",
       "id_version": 1,
-      "last_external_at": "2026-10-30T15:14:58Z",
-      "last_observed": "2026-10-30T15:15:28Z",
-      "observation_count": 3,
-      "presence_cycles": 1153,
-      "reactivation_count": 1,
+      "last_external_at": "2026-11-29T09:36:53Z",
+      "last_observed": "2026-11-29T09:37:10Z",
+      "observation_count": 4,
+      "presence_cycles": 1158,
+      "reactivation_count": 2,
       "seen_dates": [
         "2026-10-28",
-        "2026-10-30"
+        "2026-10-30",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
@@ -2594,22 +2598,23 @@
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 25,
+      "active_cycles": 31,
       "candidate_id": "9b19af974fb137b155ba351eed9af85be3140fd5c8951b45f16cb385ce978b05",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "active",
       "first_observed": "2026-11-22T18:58:40Z",
       "hostname": "rr1---sn-ajf5f5-5p.googlevideo.com",
       "id_version": 1,
-      "last_external_at": "2026-11-27T21:10:34Z",
-      "last_observed": "2026-11-27T21:10:42Z",
-      "observation_count": 5,
-      "presence_cycles": 949,
-      "reactivation_count": 2,
+      "last_external_at": "2026-11-29T09:30:39Z",
+      "last_observed": "2026-11-29T09:32:10Z",
+      "observation_count": 6,
+      "presence_cycles": 955,
+      "reactivation_count": 3,
       "seen_dates": [
         "2026-11-22",
         "2026-11-25",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
@@ -2681,40 +2686,42 @@
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 17,
+      "active_cycles": 21,
       "candidate_id": "633fe2bcd575ca35ad12fafb4a0c6d9ed8a235f968446a6825b14b76635f9fa6",
-      "current_presence": false,
-      "current_routing_status": "expired",
+      "current_presence": true,
+      "current_routing_status": "grace",
       "first_observed": "2026-11-23T17:29:59Z",
       "hostname": "rr1---sn-f5f7lnly.googlevideo.com",
       "id_version": 1,
-      "last_external_at": "2026-11-28T09:51:20Z",
-      "last_observed": "2026-11-28T09:52:13Z",
-      "observation_count": 2,
-      "presence_cycles": 649,
-      "reactivation_count": 1,
+      "last_external_at": "2026-11-29T09:06:48Z",
+      "last_observed": "2026-11-29T09:11:40Z",
+      "observation_count": 3,
+      "presence_cycles": 659,
+      "reactivation_count": 2,
       "seen_dates": [
         "2026-11-23",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 9,
+      "active_cycles": 16,
       "candidate_id": "8b0c340d14655d94aa10558c7571d643c16b3097b57b15df8b4b03b46edea57d",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "grace",
       "first_observed": "2026-11-23T17:29:59Z",
       "hostname": "rr1---sn-f5fz7n7s.googlevideo.com",
       "id_version": 1,
-      "last_external_at": "2026-11-23T17:26:04Z",
-      "last_observed": "2026-11-24T03:00:43Z",
-      "observation_count": 2,
-      "presence_cycles": 601,
-      "reactivation_count": 0,
+      "last_external_at": "2026-11-29T09:10:31Z",
+      "last_observed": "2026-11-29T09:11:40Z",
+      "observation_count": 3,
+      "presence_cycles": 611,
+      "reactivation_count": 1,
       "seen_dates": [
-        "2026-11-23"
+        "2026-11-23",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
@@ -3098,7 +3105,7 @@
       "last_external_at": "2026-11-28T22:24:13Z",
       "last_observed": "2026-11-28T22:29:00Z",
       "observation_count": 51,
-      "presence_cycles": 14906,
+      "presence_cycles": 14977,
       "reactivation_count": 32,
       "seen_dates": [
         "2026-08-24",
@@ -3169,7 +3176,7 @@
       "last_external_at": "2026-11-28T22:28:08Z",
       "last_observed": "2026-11-28T22:29:00Z",
       "observation_count": 41,
-      "presence_cycles": 12885,
+      "presence_cycles": 12956,
       "reactivation_count": 27,
       "seen_dates": [
         "2026-08-24",
@@ -3309,7 +3316,7 @@
       "last_external_at": "2026-11-28T23:12:10Z",
       "last_observed": "2026-11-28T23:14:50Z",
       "observation_count": 3,
-      "presence_cycles": 604,
+      "presence_cycles": 675,
       "reactivation_count": 1,
       "seen_dates": [
         "2026-10-21",
@@ -3348,7 +3355,7 @@
       "last_external_at": "2026-11-28T17:45:18Z",
       "last_observed": "2026-11-28T17:48:30Z",
       "observation_count": 4,
-      "presence_cycles": 1205,
+      "presence_cycles": 1276,
       "reactivation_count": 2,
       "seen_dates": [
         "2026-10-28",
@@ -3369,7 +3376,7 @@
       "last_external_at": "2026-11-28T22:30:49Z",
       "last_observed": "2026-11-28T22:34:10Z",
       "observation_count": 4,
-      "presence_cycles": 1017,
+      "presence_cycles": 1088,
       "reactivation_count": 2,
       "seen_dates": [
         "2026-09-16",
@@ -3545,7 +3552,7 @@
       "last_external_at": "2026-11-28T17:45:16Z",
       "last_observed": "2026-11-28T17:48:30Z",
       "observation_count": 7,
-      "presence_cycles": 1557,
+      "presence_cycles": 1628,
       "reactivation_count": 4,
       "seen_dates": [
         "2026-11-02",
@@ -3589,7 +3596,7 @@
       "last_external_at": "2026-11-28T17:45:18Z",
       "last_observed": "2026-11-28T17:48:30Z",
       "observation_count": 1,
-      "presence_cycles": 120,
+      "presence_cycles": 191,
       "reactivation_count": 0,
       "seen_dates": [
         "2026-11-28"
@@ -3631,7 +3638,7 @@
       "last_external_at": "2026-11-28T22:53:02Z",
       "last_observed": "2026-11-28T22:54:30Z",
       "observation_count": 2,
-      "presence_cycles": 559,
+      "presence_cycles": 630,
       "reactivation_count": 1,
       "seen_dates": [
         "2026-11-26",
@@ -3714,7 +3721,7 @@
       "last_external_at": "2026-11-28T17:45:16Z",
       "last_observed": "2026-11-28T17:48:30Z",
       "observation_count": 2,
-      "presence_cycles": 619,
+      "presence_cycles": 690,
       "reactivation_count": 1,
       "seen_dates": [
         "2026-11-26",
@@ -3754,7 +3761,7 @@
       "last_external_at": "2026-11-28T17:45:15Z",
       "last_observed": "2026-11-28T17:48:30Z",
       "observation_count": 3,
-      "presence_cycles": 1036,
+      "presence_cycles": 1107,
       "reactivation_count": 2,
       "seen_dates": [
         "2026-09-12",
@@ -4117,7 +4124,7 @@
       "active_cycles": 9,
       "candidate_id": "182aa98f40d4c2a79eb7eccc3228531231b1b2e0814b1ff1a54eb278454d2c0a",
       "current_presence": false,
-      "current_routing_status": "expired",
+      "current_routing_status": "absent",
       "first_observed": "2026-11-27T21:10:42Z",
       "hostname": "rr2---sn-2oi5h5-54.googlevideo.com",
       "id_version": 1,
@@ -4597,22 +4604,23 @@
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 35,
+      "active_cycles": 38,
       "candidate_id": "84c30a77c9ea4cd87904f03bb02e65de173cb8b902023e7a355f63408b8129fe",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "active",
       "first_observed": "2026-10-28T14:23:09Z",
       "hostname": "rr2---sn-5hne6nz6.googlevideo.com",
       "id_version": 1,
-      "last_external_at": "2026-11-26T19:27:26Z",
-      "last_observed": "2026-11-26T19:29:38Z",
-      "observation_count": 4,
-      "presence_cycles": 1660,
-      "reactivation_count": 2,
+      "last_external_at": "2026-11-29T09:42:22Z",
+      "last_observed": "2026-11-29T09:47:20Z",
+      "observation_count": 5,
+      "presence_cycles": 1663,
+      "reactivation_count": 3,
       "seen_dates": [
         "2026-10-28",
         "2026-11-01",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
@@ -5329,7 +5337,7 @@
       "last_external_at": "2026-11-28T22:28:08Z",
       "last_observed": "2026-11-28T22:29:00Z",
       "observation_count": 31,
-      "presence_cycles": 8398,
+      "presence_cycles": 8469,
       "reactivation_count": 21,
       "seen_dates": [
         "2026-09-25",
@@ -5369,7 +5377,7 @@
       "last_external_at": "2026-11-28T22:24:11Z",
       "last_observed": "2026-11-28T22:29:00Z",
       "observation_count": 53,
-      "presence_cycles": 15542,
+      "presence_cycles": 15613,
       "reactivation_count": 37,
       "seen_dates": [
         "2026-08-24",
@@ -5573,21 +5581,22 @@
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 19,
+      "active_cycles": 22,
       "candidate_id": "e357fd8358eeff25ff5dd9e21b0dcd9f83f1ea5176e8d38574e499064ee3a869",
-      "current_presence": false,
-      "current_routing_status": "expired",
+      "current_presence": true,
+      "current_routing_status": "grace",
       "first_observed": "2026-11-05T14:40:37Z",
       "hostname": "rr2---sn-oj5hn5-5t.googlevideo.com",
       "id_version": 1,
-      "last_external_at": "2026-11-27T21:18:10Z",
-      "last_observed": "2026-11-27T21:30:56Z",
-      "observation_count": 3,
-      "presence_cycles": 717,
-      "reactivation_count": 1,
+      "last_external_at": "2026-11-29T09:36:52Z",
+      "last_observed": "2026-11-29T09:37:10Z",
+      "observation_count": 4,
+      "presence_cycles": 722,
+      "reactivation_count": 2,
       "seen_dates": [
         "2026-11-05",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
@@ -5596,14 +5605,14 @@
       "active_cycles": 34,
       "candidate_id": "607630501cc6e2e7cfbf7c8257b04d5559a462264f02babbc4d2b39a966853b1",
       "current_presence": true,
-      "current_routing_status": "grace",
+      "current_routing_status": "expired",
       "first_observed": "2026-10-04T21:09:06Z",
       "hostname": "rr2---sn-oj5hn5-5v.googlevideo.com",
       "id_version": 1,
       "last_external_at": "2026-11-28T22:51:27Z",
       "last_observed": "2026-11-28T22:54:30Z",
       "observation_count": 4,
-      "presence_cycles": 1047,
+      "presence_cycles": 1118,
       "reactivation_count": 2,
       "seen_dates": [
         "2026-10-04",
@@ -5898,7 +5907,7 @@
       "last_external_at": "2026-11-28T22:48:18Z",
       "last_observed": "2026-11-28T22:49:20Z",
       "observation_count": 7,
-      "presence_cycles": 1415,
+      "presence_cycles": 1486,
       "reactivation_count": 4,
       "seen_dates": [
         "2026-10-21",
@@ -5976,7 +5985,7 @@
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 35,
+      "active_cycles": 36,
       "candidate_id": "cc78b8f13c7d1304a7649edf8bf87aad0598b1b2d7a199e4031328b71874037e",
       "current_presence": true,
       "current_routing_status": "expired",
@@ -5986,7 +5995,7 @@
       "last_external_at": "2026-11-28T22:32:41Z",
       "last_observed": "2026-11-28T22:34:10Z",
       "observation_count": 4,
-      "presence_cycles": 1302,
+      "presence_cycles": 1373,
       "reactivation_count": 2,
       "seen_dates": [
         "2026-10-15",
@@ -7648,7 +7657,7 @@
       "last_external_at": "2026-11-28T22:30:49Z",
       "last_observed": "2026-11-28T22:34:10Z",
       "observation_count": 43,
-      "presence_cycles": 13688,
+      "presence_cycles": 13759,
       "reactivation_count": 30,
       "seen_dates": [
         "2026-08-24",
@@ -7705,7 +7714,7 @@
       "suffix": "youtube.com"
     },
     {
-      "active_cycles": 325,
+      "active_cycles": 326,
       "candidate_id": "7f7b5161ce319ba63b71eb33c04cb5c145a2bb6776e2bbe362e54b55fa808c1a",
       "current_presence": true,
       "current_routing_status": "expired",
@@ -7715,7 +7724,7 @@
       "last_external_at": "2026-11-28T22:24:11Z",
       "last_observed": "2026-11-28T22:29:00Z",
       "observation_count": 38,
-      "presence_cycles": 12967,
+      "presence_cycles": 13038,
       "reactivation_count": 29,
       "seen_dates": [
         "2026-08-25",
@@ -7965,7 +7974,7 @@
       "last_external_at": "2026-11-28T22:43:54Z",
       "last_observed": "2026-11-28T22:44:20Z",
       "observation_count": 5,
-      "presence_cycles": 1673,
+      "presence_cycles": 1744,
       "reactivation_count": 3,
       "seen_dates": [
         "2026-10-02",
@@ -8169,23 +8178,24 @@
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 38,
+      "active_cycles": 44,
       "candidate_id": "5702335bb6725227bdedef164727bd0ea8ad97f1d8bd2706a57142bc9308654f",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "active",
       "first_observed": "2026-11-06T00:20:40Z",
       "hostname": "rr3---sn-u15hn5-58.googlevideo.com",
       "id_version": 1,
-      "last_external_at": "2026-11-26T16:08:02Z",
-      "last_observed": "2026-11-26T16:10:24Z",
-      "observation_count": 4,
-      "presence_cycles": 1607,
-      "reactivation_count": 3,
+      "last_external_at": "2026-11-29T09:29:40Z",
+      "last_observed": "2026-11-29T09:32:10Z",
+      "observation_count": 5,
+      "presence_cycles": 1613,
+      "reactivation_count": 4,
       "seen_dates": [
         "2026-11-06",
         "2026-11-14",
         "2026-11-19",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
@@ -8287,7 +8297,7 @@
       "last_external_at": "2026-11-28T23:04:41Z",
       "last_observed": "2026-11-28T23:09:50Z",
       "observation_count": 6,
-      "presence_cycles": 901,
+      "presence_cycles": 972,
       "reactivation_count": 3,
       "seen_dates": [
         "2026-10-28",
@@ -8309,7 +8319,7 @@
       "last_external_at": "2026-11-28T17:49:00Z",
       "last_observed": "2026-11-28T17:53:40Z",
       "observation_count": 1,
-      "presence_cycles": 119,
+      "presence_cycles": 190,
       "reactivation_count": 0,
       "seen_dates": [
         "2026-11-28"
@@ -9202,7 +9212,7 @@
       "last_external_at": "2026-11-28T23:11:42Z",
       "last_observed": "2026-11-28T23:14:50Z",
       "observation_count": 5,
-      "presence_cycles": 1639,
+      "presence_cycles": 1710,
       "reactivation_count": 3,
       "seen_dates": [
         "2026-09-01",
@@ -9265,7 +9275,7 @@
       "last_external_at": "2026-11-28T22:47:54Z",
       "last_observed": "2026-11-28T22:49:20Z",
       "observation_count": 4,
-      "presence_cycles": 1234,
+      "presence_cycles": 1305,
       "reactivation_count": 2,
       "seen_dates": [
         "2026-09-28",
@@ -9495,21 +9505,22 @@
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 19,
+      "active_cycles": 24,
       "candidate_id": "c33b41edfddfea79b40e54d59904d7572e871bd41b7bb016476418238d89a01a",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "active",
       "first_observed": "2026-11-22T21:17:23Z",
       "hostname": "rr4---sn-ajf5f5-5p.googlevideo.com",
       "id_version": 1,
-      "last_external_at": "2026-11-27T21:10:43Z",
-      "last_observed": "2026-11-27T21:15:43Z",
-      "observation_count": 2,
-      "presence_cycles": 860,
-      "reactivation_count": 1,
+      "last_external_at": "2026-11-29T09:29:36Z",
+      "last_observed": "2026-11-29T09:32:10Z",
+      "observation_count": 3,
+      "presence_cycles": 866,
+      "reactivation_count": 2,
       "seen_dates": [
         "2026-11-22",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
@@ -9544,41 +9555,43 @@
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 7,
+      "active_cycles": 18,
       "candidate_id": "df3cd27eb244fee7845e1416155bc1bc4b0f582b5a2147b671cc0c5d1c8b1aaf",
-      "current_presence": false,
-      "current_routing_status": "expired",
+      "current_presence": true,
+      "current_routing_status": "grace",
       "first_observed": "2026-11-28T09:31:43Z",
       "hostname": "rr4---sn-f5f7kn7e.googlevideo.com",
       "id_version": 1,
-      "last_external_at": "2026-11-28T09:28:53Z",
-      "last_observed": "2026-11-28T09:31:43Z",
-      "observation_count": 1,
-      "presence_cycles": 52,
-      "reactivation_count": 0,
+      "last_external_at": "2026-11-29T08:59:56Z",
+      "last_observed": "2026-11-29T09:01:30Z",
+      "observation_count": 2,
+      "presence_cycles": 64,
+      "reactivation_count": 1,
       "seen_dates": [
-        "2026-11-28"
+        "2026-11-28",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 28,
+      "active_cycles": 34,
       "candidate_id": "2753245e042db500e52850ab0c17384e9291cda63b51a24d7cbe1de0ba43e7f5",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "expired",
       "first_observed": "2026-11-22T21:17:23Z",
       "hostname": "rr4---sn-f5f7lnl7.googlevideo.com",
       "id_version": 1,
-      "last_external_at": "2026-11-27T21:03:05Z",
-      "last_observed": "2026-11-27T21:30:56Z",
-      "observation_count": 6,
-      "presence_cycles": 1027,
-      "reactivation_count": 2,
+      "last_external_at": "2026-11-29T08:54:30Z",
+      "last_observed": "2026-11-29T08:56:20Z",
+      "observation_count": 7,
+      "presence_cycles": 1040,
+      "reactivation_count": 3,
       "seen_dates": [
         "2026-11-22",
         "2026-11-25",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
@@ -9782,7 +9795,7 @@
       "last_external_at": "2026-11-28T22:24:11Z",
       "last_observed": "2026-11-28T22:29:00Z",
       "observation_count": 49,
-      "presence_cycles": 14969,
+      "presence_cycles": 15040,
       "reactivation_count": 32,
       "seen_dates": [
         "2026-08-24",
@@ -9852,7 +9865,7 @@
       "last_external_at": "2026-11-28T22:25:41Z",
       "last_observed": "2026-11-28T22:29:00Z",
       "observation_count": 45,
-      "presence_cycles": 14025,
+      "presence_cycles": 14096,
       "reactivation_count": 31,
       "seen_dates": [
         "2026-08-24",
@@ -9940,7 +9953,7 @@
       "last_external_at": "2026-11-28T22:43:20Z",
       "last_observed": "2026-11-28T22:44:20Z",
       "observation_count": 6,
-      "presence_cycles": 904,
+      "presence_cycles": 975,
       "reactivation_count": 2,
       "seen_dates": [
         "2026-11-05",
@@ -10059,7 +10072,7 @@
       "last_external_at": "2026-11-28T17:49:00Z",
       "last_observed": "2026-11-28T17:53:40Z",
       "observation_count": 1,
-      "presence_cycles": 119,
+      "presence_cycles": 190,
       "reactivation_count": 0,
       "seen_dates": [
         "2026-11-28"
@@ -10078,7 +10091,7 @@
       "last_external_at": "2026-11-28T17:45:15Z",
       "last_observed": "2026-11-28T17:48:30Z",
       "observation_count": 1,
-      "presence_cycles": 120,
+      "presence_cycles": 191,
       "reactivation_count": 0,
       "seen_dates": [
         "2026-11-28"
@@ -10252,7 +10265,7 @@
       "last_external_at": "2026-11-28T23:00:42Z",
       "last_observed": "2026-11-28T23:09:50Z",
       "observation_count": 11,
-      "presence_cycles": 2002,
+      "presence_cycles": 2073,
       "reactivation_count": 5,
       "seen_dates": [
         "2026-10-28",
@@ -10318,7 +10331,7 @@
       "last_external_at": "2026-11-28T23:12:12Z",
       "last_observed": "2026-11-28T23:14:50Z",
       "observation_count": 5,
-      "presence_cycles": 996,
+      "presence_cycles": 1067,
       "reactivation_count": 2,
       "seen_dates": [
         "2026-09-30",
@@ -10339,7 +10352,7 @@
       "last_external_at": "2026-11-28T22:40:28Z",
       "last_observed": "2026-11-28T22:44:20Z",
       "observation_count": 9,
-      "presence_cycles": 1021,
+      "presence_cycles": 1092,
       "reactivation_count": 4,
       "seen_dates": [
         "2026-10-10",
@@ -10401,7 +10414,7 @@
       "last_external_at": "2026-11-28T17:45:18Z",
       "last_observed": "2026-11-28T17:48:30Z",
       "observation_count": 6,
-      "presence_cycles": 1370,
+      "presence_cycles": 1441,
       "reactivation_count": 4,
       "seen_dates": [
         "2026-09-19",
@@ -11140,14 +11153,14 @@
       "active_cycles": 12,
       "candidate_id": "514a2d3d17c689269a44e71e0a9556ab63b19d47e51bdb446660ab587c73db9a",
       "current_presence": true,
-      "current_routing_status": "grace",
+      "current_routing_status": "expired",
       "first_observed": "2026-11-28T23:14:50Z",
       "hostname": "rr5---sn-5hne6nsr.googlevideo.com",
       "id_version": 1,
       "last_external_at": "2026-11-28T23:14:42Z",
       "last_observed": "2026-11-28T23:14:50Z",
       "observation_count": 1,
-      "presence_cycles": 56,
+      "presence_cycles": 127,
       "reactivation_count": 0,
       "seen_dates": [
         "2026-11-28"
@@ -11171,6 +11184,25 @@
       "seen_dates": [
         "2026-10-03",
         "2026-10-19"
+      ],
+      "state": "observed",
+      "suffix": "googlevideo.com"
+    },
+    {
+      "active_cycles": 2,
+      "candidate_id": "1e71a57674b348566954c9039bbc6a8c30d945a17225145a5e44dd22554d4f82",
+      "current_presence": true,
+      "current_routing_status": "active",
+      "first_observed": "2026-11-29T09:52:30Z",
+      "hostname": "rr5---sn-5hne6nz6.googlevideo.com",
+      "id_version": 1,
+      "last_external_at": "2026-11-29T09:47:59Z",
+      "last_observed": "2026-11-29T09:52:30Z",
+      "observation_count": 1,
+      "presence_cycles": 2,
+      "reactivation_count": 0,
+      "seen_dates": [
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
@@ -11234,6 +11266,25 @@
         "2026-09-02",
         "2026-09-25",
         "2026-11-03"
+      ],
+      "state": "observed",
+      "suffix": "googlevideo.com"
+    },
+    {
+      "active_cycles": 5,
+      "candidate_id": "4b5a9a35677f4dd2f60656791e44c657cd8f0336a0dcb624bf6b65c24f308bf5",
+      "current_presence": true,
+      "current_routing_status": "active",
+      "first_observed": "2026-11-29T09:37:10Z",
+      "hostname": "rr5---sn-5hnekn7l.googlevideo.com",
+      "id_version": 1,
+      "last_external_at": "2026-11-29T09:36:10Z",
+      "last_observed": "2026-11-29T09:37:10Z",
+      "observation_count": 1,
+      "presence_cycles": 5,
+      "reactivation_count": 0,
+      "seen_dates": [
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
@@ -11619,10 +11670,29 @@
       "suffix": "googlevideo.com"
     },
     {
+      "active_cycles": 3,
+      "candidate_id": "979db619de2a7e8be78ef7ad64553a39f6db3c9952a62ddcd0d71ca332b90524",
+      "current_presence": true,
+      "current_routing_status": "active",
+      "first_observed": "2026-11-29T09:47:20Z",
+      "hostname": "rr5---sn-f5f7kn7e.googlevideo.com",
+      "id_version": 1,
+      "last_external_at": "2026-11-29T09:42:21Z",
+      "last_observed": "2026-11-29T09:47:20Z",
+      "observation_count": 1,
+      "presence_cycles": 3,
+      "reactivation_count": 0,
+      "seen_dates": [
+        "2026-11-29"
+      ],
+      "state": "observed",
+      "suffix": "googlevideo.com"
+    },
+    {
       "active_cycles": 22,
       "candidate_id": "d6322f340fb3c07c6b3b6ba48c06c923541ce9a2332caa95df74395ea89d4496",
       "current_presence": false,
-      "current_routing_status": "expired",
+      "current_routing_status": "absent",
       "first_observed": "2026-11-25T20:52:03Z",
       "hostname": "rr5---sn-f5f7lnl7.googlevideo.com",
       "id_version": 1,
@@ -11639,20 +11709,21 @@
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 10,
+      "active_cycles": 15,
       "candidate_id": "e636cea822033f2f8a85ad8719d573c44cc98178149f5d680553f97a1eb8aa9f",
-      "current_presence": false,
+      "current_presence": true,
       "current_routing_status": "expired",
       "first_observed": "2026-11-28T09:41:48Z",
       "hostname": "rr5---sn-f5fz7n7s.googlevideo.com",
       "id_version": 1,
-      "last_external_at": "2026-11-28T09:38:37Z",
-      "last_observed": "2026-11-28T09:41:48Z",
-      "observation_count": 1,
-      "presence_cycles": 50,
-      "reactivation_count": 0,
+      "last_external_at": "2026-11-29T09:02:08Z",
+      "last_observed": "2026-11-29T09:06:40Z",
+      "observation_count": 2,
+      "presence_cycles": 61,
+      "reactivation_count": 1,
       "seen_dates": [
-        "2026-11-28"
+        "2026-11-28",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
@@ -11767,7 +11838,7 @@
       "last_external_at": "2026-11-28T22:28:07Z",
       "last_observed": "2026-11-28T22:29:00Z",
       "observation_count": 46,
-      "presence_cycles": 14645,
+      "presence_cycles": 14716,
       "reactivation_count": 30,
       "seen_dates": [
         "2026-08-24",
@@ -11835,7 +11906,7 @@
       "last_external_at": "2026-11-28T22:24:14Z",
       "last_observed": "2026-11-28T22:29:00Z",
       "observation_count": 47,
-      "presence_cycles": 15806,
+      "presence_cycles": 15877,
       "reactivation_count": 33,
       "seen_dates": [
         "2026-08-25",
@@ -11943,7 +12014,7 @@
       "last_external_at": "2026-11-28T22:51:32Z",
       "last_observed": "2026-11-28T22:54:30Z",
       "observation_count": 7,
-      "presence_cycles": 1488,
+      "presence_cycles": 1559,
       "reactivation_count": 3,
       "seen_dates": [
         "2026-10-16",
@@ -11955,22 +12026,23 @@
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 37,
+      "active_cycles": 40,
       "candidate_id": "837d65c35dad49fe2920d4d0000a294063a7863e06a1d144cac8373683112260",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "grace",
       "first_observed": "2026-10-28T14:13:05Z",
       "hostname": "rr5---sn-oj5hn5-5a.googlevideo.com",
       "id_version": 1,
-      "last_external_at": "2026-11-27T21:01:14Z",
-      "last_observed": "2026-11-28T00:50:34Z",
-      "observation_count": 6,
-      "presence_cycles": 890,
-      "reactivation_count": 2,
+      "last_external_at": "2026-11-29T09:37:13Z",
+      "last_observed": "2026-11-29T09:47:20Z",
+      "observation_count": 8,
+      "presence_cycles": 894,
+      "reactivation_count": 3,
       "seen_dates": [
         "2026-10-28",
         "2026-11-03",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
@@ -11996,21 +12068,22 @@
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 15,
+      "active_cycles": 23,
       "candidate_id": "0a96b3748a7c269a94ea44ed4ca70e8f4be4f8ab8cc71dbea0ba0861f5089505",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "expired",
       "first_observed": "2026-11-15T11:58:12Z",
       "hostname": "rr5---sn-oj5hn5-5g.googlevideo.com",
       "id_version": 1,
-      "last_external_at": "2026-11-18T21:52:53Z",
-      "last_observed": "2026-11-18T21:58:54Z",
-      "observation_count": 3,
-      "presence_cycles": 158,
-      "reactivation_count": 1,
+      "last_external_at": "2026-11-29T08:47:58Z",
+      "last_observed": "2026-11-29T08:51:10Z",
+      "observation_count": 4,
+      "presence_cycles": 172,
+      "reactivation_count": 2,
       "seen_dates": [
         "2026-11-15",
-        "2026-11-18"
+        "2026-11-18",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
@@ -12026,7 +12099,7 @@
       "last_external_at": "2026-11-28T22:44:04Z",
       "last_observed": "2026-11-28T22:44:20Z",
       "observation_count": 2,
-      "presence_cycles": 582,
+      "presence_cycles": 653,
       "reactivation_count": 1,
       "seen_dates": [
         "2026-11-05",
@@ -12036,20 +12109,21 @@
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 8,
+      "active_cycles": 17,
       "candidate_id": "f7b0ab831f9eb5e14ab49e2a5ad68886f38da0a4f502a0319d3f6c902281aec8",
-      "current_presence": false,
+      "current_presence": true,
       "current_routing_status": "expired",
       "first_observed": "2026-11-28T11:14:33Z",
       "hostname": "rr5---sn-oj5hn5-5t.googlevideo.com",
       "id_version": 1,
-      "last_external_at": "2026-11-28T11:10:17Z",
-      "last_observed": "2026-11-28T11:14:33Z",
-      "observation_count": 1,
-      "presence_cycles": 32,
-      "reactivation_count": 0,
+      "last_external_at": "2026-11-29T08:52:22Z",
+      "last_observed": "2026-11-29T08:56:20Z",
+      "observation_count": 2,
+      "presence_cycles": 45,
+      "reactivation_count": 1,
       "seen_dates": [
-        "2026-11-28"
+        "2026-11-28",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "googlevideo.com"
@@ -12346,7 +12420,7 @@
       "last_external_at": "2026-11-28T22:46:31Z",
       "last_observed": "2026-11-28T22:49:20Z",
       "observation_count": 2,
-      "presence_cycles": 626,
+      "presence_cycles": 697,
       "reactivation_count": 1,
       "seen_dates": [
         "2026-11-12",
@@ -12399,7 +12473,7 @@
       "active_cycles": 9,
       "candidate_id": "861b0743a00f1a5a2c85977a4e73ead75d9ae3dbaf57e6299168954c766c3b97",
       "current_presence": false,
-      "current_routing_status": "expired",
+      "current_routing_status": "absent",
       "first_observed": "2026-11-27T21:05:33Z",
       "hostname": "rr5---sn-u15hn5-cc.googlevideo.com",
       "id_version": 1,
@@ -12753,17 +12827,17 @@
       "suffix": "googlevideo.com"
     },
     {
-      "active_cycles": 1303,
+      "active_cycles": 1309,
       "candidate_id": "12dee0d3e79a9bbfbaa1331d890eab70ef36018ed48c2b51401c96e2f84779ae",
       "current_presence": true,
-      "current_routing_status": "expired",
+      "current_routing_status": "active",
       "first_observed": "2026-08-27T20:48:41Z",
       "hostname": "s.youtube.com",
       "id_version": 1,
-      "last_external_at": "2026-11-28T23:59:15Z",
-      "last_observed": "2026-11-29T00:05:45Z",
-      "observation_count": 2497,
-      "presence_cycles": 24932,
+      "last_external_at": "2026-11-29T09:54:20Z",
+      "last_observed": "2026-11-29T09:57:30Z",
+      "observation_count": 2511,
+      "presence_cycles": 25003,
       "reactivation_count": 24,
       "seen_dates": [
         "2026-08-27",
@@ -12857,7 +12931,8 @@
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "youtube.com"
@@ -12921,17 +12996,17 @@
       "suffix": "youtube-nocookie.com"
     },
     {
-      "active_cycles": 1070,
+      "active_cycles": 1072,
       "candidate_id": "944da622638023871fc1a87f46dfad48d02cfbbfdf837fdc56405bb5bab2fb60",
       "current_presence": true,
-      "current_routing_status": "expired",
+      "current_routing_status": "grace",
       "first_observed": "2026-08-27T16:51:21Z",
       "hostname": "www.youtube.com",
       "id_version": 1,
-      "last_external_at": "2026-11-28T23:51:52Z",
-      "last_observed": "2026-11-28T23:55:40Z",
-      "observation_count": 1989,
-      "presence_cycles": 25355,
+      "last_external_at": "2026-11-29T09:51:48Z",
+      "last_observed": "2026-11-29T09:52:30Z",
+      "observation_count": 2000,
+      "presence_cycles": 25426,
       "reactivation_count": 23,
       "seen_dates": [
         "2026-08-27",
@@ -13026,14 +13101,15 @@
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-11-29"
       ],
       "state": "observed",
       "suffix": "youtube.com"
     }
   ],
-  "content_hash": "826495c4582ec8092fc781b65219d6a163696b87cb4a6358fbe901ee11d30206",
-  "generated_at": "2026-11-29T03:55:00Z",
+  "content_hash": "b517839485e282bcf152972b4fbf0da7f50015fca1f1725667d05ebc2c228f63",
+  "generated_at": "2026-11-29T09:57:30Z",
   "hash_algorithm": "sha256",
   "history_scope": "since_analytics_start",
   "observer_id": "76e41c45-c36a-471f-9aa1-7db362959514",
