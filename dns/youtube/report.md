@@ -1,13 +1,13 @@
 # Youtube DNS Maintenance Report
 
-Generated: `2026-11-29T20:26:06Z`
+Generated: `2026-11-30T08:03:19Z`
 
 ## DNS lifecycle
 
 | State | Hosts |
 |---|---:|
-| Active | 164 |
-| Pending | 6 |
+| Active | 170 |
+| Pending | 10 |
 | Suspect | 0 |
 | Quarantine | 13 |
 | Excluded | 0 |
@@ -17,7 +17,7 @@ Generated: `2026-11-29T20:26:06Z`
 
 | State | Hosts |
 |---|---:|
-| Alive | 164 |
+| Alive | 170 |
 | Unknown | 0 |
 | Suspect | 0 |
 | Dead | 0 |
@@ -26,7 +26,7 @@ Generated: `2026-11-29T20:26:06Z`
 
 The score is based on measured HTTPS/TLS checks within the configured calendar-day window. SKIPPED observations are excluded.
 
-Measured hosts: **164**
+Measured hosts: **170**
 Average stability: **100.0%**
 
 ## Current HTTPS/TLS failures
@@ -35,7 +35,7 @@ No current HTTPS/TLS failures.
 
 ## Discovery
 
-Discovery state updated: `2026-11-29T20:26:06Z`
+Discovery state updated: `2026-11-30T08:03:19Z`
 
 ## Notes
 
