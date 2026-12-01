@@ -9,6 +9,7 @@ add list=youtube address=74.125.7.0/24 comment=youtube
 add list=youtube address=74.125.8.0/24 comment=youtube
 add list=youtube address=74.125.100.0/24 comment=youtube
 add list=youtube address=74.125.104.0/24 comment=youtube
+add list=youtube address=74.125.108.0/24 comment=youtube
 add list=youtube address=74.125.110.0/23 comment=youtube
 add list=youtube address=74.125.131.0/24 comment=youtube
 add list=youtube address=74.125.153.0/24 comment=youtube
@@ -21,11 +22,9 @@ add list=youtube address=108.177.14.0/24 comment=youtube
 add list=youtube address=142.250.31.0/24 comment=youtube
 add list=youtube address=142.250.150.0/24 comment=youtube
 add list=youtube address=142.250.178.0/24 comment=youtube
-add list=youtube address=142.250.184.0/24 comment=youtube
 add list=youtube address=142.251.1.0/24 comment=youtube
 add list=youtube address=142.251.16.0/24 comment=youtube
 add list=youtube address=142.251.38.0/24 comment=youtube
-add list=youtube address=142.251.47.0/24 comment=youtube
 add list=youtube address=142.251.111.0/24 comment=youtube
 add list=youtube address=142.251.142.0/23 comment=youtube
 add list=youtube address=142.251.144.0/22 comment=youtube
@@ -35,6 +34,7 @@ add list=youtube address=142.251.156.0/23 comment=youtube
 add list=youtube address=142.251.163.0/24 comment=youtube
 add list=youtube address=142.251.167.0/24 comment=youtube
 add list=youtube address=142.251.179.0/24 comment=youtube
+add list=youtube address=142.251.216.0/24 comment=youtube
 add list=youtube address=172.217.19.0/24 comment=youtube
 add list=youtube address=172.217.20.0/24 comment=youtube
 add list=youtube address=172.217.112.0/22 comment=youtube
@@ -59,7 +59,6 @@ add list=youtube address=173.194.188.0/24 comment=youtube
 add list=youtube address=173.194.220.0/23 comment=youtube
 add list=youtube address=173.194.222.0/24 comment=youtube
 add list=youtube address=192.178.40.0/23 comment=youtube
-add list=youtube address=192.178.54.0/24 comment=youtube
 add list=youtube address=192.178.155.0/24 comment=youtube
 add list=youtube address=192.178.218.0/24 comment=youtube
 add list=youtube address=192.179.18.0/24 comment=youtube
