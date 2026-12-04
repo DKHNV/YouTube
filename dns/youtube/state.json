@@ -2,18 +2,18 @@
   "hosts": {
     "admin-green-qa.youtube.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 47,
+      "consecutive_negative_checks": 48,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T08:21:34Z",
       "hostname": "admin-green-qa.youtube.com",
       "ipv4": [],
-      "last_check": "2026-12-03T07:00:56Z",
-      "last_failure": "2026-12-03T07:00:56Z",
-      "last_negative": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
+      "last_failure": "2026-12-04T07:50:19Z",
+      "last_negative": "2026-12-04T07:50:19Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 47,
+      "negative_observations": 48,
       "negative_since": "2026-11-09T22:15:48Z",
       "quarantined_at": "2026-11-17T07:47:49Z",
       "resolver_results": {
@@ -38,18 +38,18 @@
     },
     "admin-py3.youtube.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 47,
+      "consecutive_negative_checks": 48,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T08:21:34Z",
       "hostname": "admin-py3.youtube.com",
       "ipv4": [],
-      "last_check": "2026-12-03T07:00:56Z",
-      "last_failure": "2026-12-03T07:00:56Z",
-      "last_negative": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
+      "last_failure": "2026-12-04T07:50:19Z",
+      "last_negative": "2026-12-04T07:50:19Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 47,
+      "negative_observations": 48,
       "negative_since": "2026-11-09T22:15:48Z",
       "quarantined_at": "2026-11-17T07:47:49Z",
       "resolver_results": {
@@ -74,18 +74,18 @@
     },
     "admin-release-qa.youtube.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 47,
+      "consecutive_negative_checks": 48,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T08:21:34Z",
       "hostname": "admin-release-qa.youtube.com",
       "ipv4": [],
-      "last_check": "2026-12-03T07:00:56Z",
-      "last_failure": "2026-12-03T07:00:56Z",
-      "last_negative": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
+      "last_failure": "2026-12-04T07:50:19Z",
+      "last_negative": "2026-12-04T07:50:19Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 47,
+      "negative_observations": 48,
       "negative_since": "2026-11-09T22:15:48Z",
       "quarantined_at": "2026-11-17T07:47:49Z",
       "resolver_results": {
@@ -116,24 +116,19 @@
       "first_seen": "2026-08-21T08:21:34Z",
       "hostname": "admin.youtube.com",
       "ipv4": [
-        "142.251.41.78",
-        "173.194.206.100",
-        "173.194.206.101",
-        "173.194.206.102",
-        "173.194.206.113",
-        "173.194.206.138",
-        "173.194.206.139",
-        "173.194.208.100",
-        "173.194.208.101",
-        "173.194.208.102",
-        "173.194.208.113",
-        "173.194.208.138",
-        "173.194.208.139"
+        "74.125.132.100",
+        "74.125.132.101",
+        "74.125.132.102",
+        "74.125.132.113",
+        "74.125.132.138",
+        "74.125.132.139",
+        "142.251.210.206",
+        "142.251.215.142"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -141,31 +136,26 @@
         "1.1.1.1": {
           "canonical_name": "www3.l.google.com",
           "ipv4": [
-            "142.251.41.78"
+            "142.251.215.142"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "www3.l.google.com",
           "ipv4": [
-            "173.194.206.100",
-            "173.194.206.101",
-            "173.194.206.102",
-            "173.194.206.113",
-            "173.194.206.138",
-            "173.194.206.139"
+            "74.125.132.100",
+            "74.125.132.101",
+            "74.125.132.102",
+            "74.125.132.113",
+            "74.125.132.138",
+            "74.125.132.139"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "www3.l.google.com",
           "ipv4": [
-            "173.194.208.100",
-            "173.194.208.101",
-            "173.194.208.102",
-            "173.194.208.113",
-            "173.194.208.138",
-            "173.194.208.139"
+            "142.251.210.206"
           ],
           "status": "OK"
         }
@@ -184,14 +174,14 @@
       "first_seen": "2026-08-21T08:17:33Z",
       "hostname": "ai.ytimg.com",
       "ipv4": [
-        "172.253.151.129",
-        "192.178.129.129",
+        "64.233.181.129",
+        "142.250.114.129",
         "192.178.212.129"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -206,14 +196,14 @@
         "8.8.8.8": {
           "canonical_name": "ai.ytimg.com",
           "ipv4": [
-            "192.178.129.129"
+            "64.233.181.129"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "ai.ytimg.com",
           "ipv4": [
-            "172.253.151.129"
+            "142.250.114.129"
           ],
           "status": "OK"
         }
@@ -232,24 +222,19 @@
       "first_seen": "2026-09-11T01:00:45Z",
       "hostname": "consent.youtube.com",
       "ipv4": [
+        "108.177.121.100",
+        "108.177.121.101",
+        "108.177.121.102",
+        "108.177.121.113",
+        "108.177.121.138",
+        "108.177.121.139",
         "142.251.34.238",
-        "172.253.156.100",
-        "172.253.156.101",
-        "172.253.156.102",
-        "172.253.156.113",
-        "172.253.156.138",
-        "172.253.156.139",
-        "173.194.64.100",
-        "173.194.64.101",
-        "173.194.64.102",
-        "173.194.64.113",
-        "173.194.64.138",
-        "173.194.64.139"
+        "142.251.41.78"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -257,31 +242,26 @@
         "1.1.1.1": {
           "canonical_name": "consent.youtube.com",
           "ipv4": [
-            "142.251.34.238"
+            "142.251.41.78"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "consent.youtube.com",
           "ipv4": [
-            "173.194.64.100",
-            "173.194.64.101",
-            "173.194.64.102",
-            "173.194.64.113",
-            "173.194.64.138",
-            "173.194.64.139"
+            "108.177.121.100",
+            "108.177.121.101",
+            "108.177.121.102",
+            "108.177.121.113",
+            "108.177.121.138",
+            "108.177.121.139"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "consent.youtube.com",
           "ipv4": [
-            "172.253.156.100",
-            "172.253.156.101",
-            "172.253.156.102",
-            "172.253.156.113",
-            "172.253.156.138",
-            "172.253.156.139"
+            "142.251.34.238"
           ],
           "status": "OK"
         }
@@ -308,19 +288,19 @@
       "first_seen": "2026-08-21T08:21:34Z",
       "hostname": "creatoracademy.youtube.com",
       "ipv4": [
-        "142.251.41.142",
-        "142.251.210.238",
-        "192.178.212.100",
-        "192.178.212.101",
-        "192.178.212.102",
-        "192.178.212.113",
-        "192.178.212.138",
-        "192.178.212.139"
+        "142.250.125.100",
+        "142.250.125.101",
+        "142.250.125.102",
+        "142.250.125.113",
+        "142.250.125.138",
+        "142.250.125.139",
+        "142.251.34.238",
+        "142.251.210.206"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -328,26 +308,26 @@
         "1.1.1.1": {
           "canonical_name": "creatoracademy.youtube.com",
           "ipv4": [
-            "142.251.41.142"
+            "142.251.210.206"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "creatoracademy.youtube.com",
           "ipv4": [
-            "192.178.212.100",
-            "192.178.212.101",
-            "192.178.212.102",
-            "192.178.212.113",
-            "192.178.212.138",
-            "192.178.212.139"
+            "142.250.125.100",
+            "142.250.125.101",
+            "142.250.125.102",
+            "142.250.125.113",
+            "142.250.125.138",
+            "142.250.125.139"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "creatoracademy.youtube.com",
           "ipv4": [
-            "142.251.210.238"
+            "142.251.34.238"
           ],
           "status": "OK"
         }
@@ -359,21 +339,47 @@
       "status": "active"
     },
     "effects.usercontent.youtube.com": {
-      "canonical_name": null,
+      "canonical_name": "effects.usercontent.youtube.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "effects.usercontent.youtube.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "142.250.177.225",
+        "172.217.214.132",
+        "172.253.135.132"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "effects.usercontent.youtube.com",
+          "ipv4": [
+            "142.250.177.225"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "effects.usercontent.youtube.com",
+          "ipv4": [
+            "172.217.214.132"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "effects.usercontent.youtube.com",
+          "ipv4": [
+            "172.253.135.132"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "28a8c7f9723760ad847954ed0b016de1cf1df95dc58ce659b15397da5f1e6c11",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -386,7 +392,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "i.ytimg.com": {
       "canonical_name": "i.ytimg.com",
@@ -405,10 +411,10 @@
         "192.178.40.6",
         "192.178.41.6"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -480,10 +486,10 @@
         "192.178.40.6",
         "192.178.41.6"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -556,10 +562,10 @@
         "216.239.36.60",
         "216.239.38.60"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -606,10 +612,10 @@
         "216.239.36.64",
         "216.239.38.64"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -653,41 +659,57 @@
       "first_seen": "2026-09-02T15:04:22Z",
       "hostname": "img.youtube.com",
       "ipv4": [
-        "142.250.125.102",
-        "142.250.125.139",
+        "142.250.26.101",
+        "142.250.113.100",
+        "142.250.113.101",
+        "142.250.113.113",
+        "142.250.113.138",
+        "142.250.125.101",
+        "142.250.138.139",
         "142.250.177.78",
         "142.250.177.238",
+        "142.250.188.174",
         "142.250.189.110",
-        "142.250.189.142",
         "142.250.217.110",
         "142.251.32.14",
-        "142.251.34.238",
         "142.251.41.78",
         "142.251.41.142",
-        "142.251.184.101",
-        "142.251.189.102",
+        "142.251.116.101",
+        "142.251.116.113",
+        "142.251.116.138",
+        "142.251.116.139",
         "142.251.210.110",
         "142.251.210.206",
         "142.251.210.238",
         "142.251.211.14",
-        "142.251.214.78",
-        "172.253.155.139",
-        "173.194.192.113",
-        "173.194.192.138",
-        "173.194.193.113",
-        "173.194.193.139",
-        "173.194.194.102",
-        "173.194.194.113",
-        "173.194.194.139",
-        "173.194.195.113",
-        "209.85.145.100",
-        "209.85.145.101",
-        "209.85.145.139"
+        "142.251.211.46",
+        "142.251.215.142",
+        "172.217.214.102",
+        "172.217.214.139",
+        "172.253.155.113",
+        "173.194.42.101",
+        "173.194.42.113",
+        "173.194.64.100",
+        "173.194.208.139",
+        "192.178.129.101",
+        "192.178.209.100",
+        "192.178.209.101",
+        "192.178.209.102",
+        "192.178.209.113",
+        "192.178.209.138",
+        "192.178.209.139",
+        "192.178.212.101",
+        "192.178.220.100",
+        "192.178.220.138",
+        "192.179.17.100",
+        "192.179.22.100",
+        "192.179.22.102",
+        "192.179.22.139"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -697,55 +719,62 @@
           "ipv4": [
             "142.250.177.78",
             "142.250.177.238",
-            "142.250.189.142",
+            "142.250.188.174",
+            "142.250.189.110",
             "142.250.217.110",
+            "142.251.32.14",
             "142.251.41.78",
             "142.251.41.142",
             "142.251.210.110",
             "142.251.210.206",
             "142.251.210.238",
             "142.251.211.14",
-            "142.251.214.78"
+            "142.251.211.46",
+            "142.251.215.142"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "ytimg.l.google.com",
           "ipv4": [
-            "142.250.125.102",
-            "142.250.125.139",
-            "142.251.184.101",
-            "142.251.189.102",
-            "172.253.155.139",
-            "173.194.192.113",
-            "173.194.192.138",
-            "173.194.193.113",
-            "173.194.193.139",
-            "173.194.194.102",
-            "173.194.194.113",
-            "173.194.194.139",
-            "173.194.195.113",
-            "209.85.145.100",
-            "209.85.145.101",
-            "209.85.145.139"
+            "142.250.125.101",
+            "172.217.214.102",
+            "172.217.214.139",
+            "172.253.155.113",
+            "173.194.42.101",
+            "173.194.42.113",
+            "173.194.64.100",
+            "192.178.129.101",
+            "192.178.209.100",
+            "192.178.209.101",
+            "192.178.209.102",
+            "192.178.209.113",
+            "192.178.209.138",
+            "192.178.209.139",
+            "192.178.212.101",
+            "192.179.17.100"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "ytimg.l.google.com",
           "ipv4": [
-            "142.250.177.78",
-            "142.250.177.238",
-            "142.250.189.110",
-            "142.250.217.110",
-            "142.251.32.14",
-            "142.251.34.238",
-            "142.251.41.78",
-            "142.251.41.142",
-            "142.251.210.110",
-            "142.251.210.206",
-            "142.251.210.238",
-            "142.251.211.14"
+            "142.250.26.101",
+            "142.250.113.100",
+            "142.250.113.101",
+            "142.250.113.113",
+            "142.250.113.138",
+            "142.250.138.139",
+            "142.251.116.101",
+            "142.251.116.113",
+            "142.251.116.138",
+            "142.251.116.139",
+            "173.194.208.139",
+            "192.178.220.100",
+            "192.178.220.138",
+            "192.179.22.100",
+            "192.179.22.102",
+            "192.179.22.139"
           ],
           "status": "OK"
         }
@@ -772,24 +801,19 @@
       "first_seen": "2026-08-21T07:50:39Z",
       "hostname": "m.youtube.com",
       "ipv4": [
-        "142.251.32.14",
-        "172.253.135.100",
-        "172.253.135.101",
-        "172.253.135.102",
-        "172.253.135.113",
-        "172.253.135.138",
-        "172.253.135.139",
-        "192.178.212.100",
-        "192.178.212.101",
-        "192.178.212.102",
-        "192.178.212.113",
-        "192.178.212.138",
-        "192.178.212.139"
+        "142.250.217.110",
+        "142.251.34.238",
+        "142.251.184.100",
+        "142.251.184.101",
+        "142.251.184.102",
+        "142.251.184.113",
+        "142.251.184.138",
+        "142.251.184.139"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -797,31 +821,26 @@
         "1.1.1.1": {
           "canonical_name": "m.youtube.com",
           "ipv4": [
-            "142.251.32.14"
+            "142.251.34.238"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "m.youtube.com",
           "ipv4": [
-            "192.178.212.100",
-            "192.178.212.101",
-            "192.178.212.102",
-            "192.178.212.113",
-            "192.178.212.138",
-            "192.178.212.139"
+            "142.251.184.100",
+            "142.251.184.101",
+            "142.251.184.102",
+            "142.251.184.113",
+            "142.251.184.138",
+            "142.251.184.139"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "m.youtube.com",
           "ipv4": [
-            "172.253.135.100",
-            "172.253.135.101",
-            "172.253.135.102",
-            "172.253.135.113",
-            "172.253.135.138",
-            "172.253.135.139"
+            "142.250.217.110"
           ],
           "status": "OK"
         }
@@ -885,10 +904,10 @@
         "142.251.156.4",
         "142.251.157.4"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -956,13 +975,13 @@
         "74.125.69.113",
         "74.125.69.138",
         "74.125.69.139",
-        "142.250.189.110",
-        "142.250.217.110"
+        "142.250.217.110",
+        "142.251.214.206"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -989,7 +1008,7 @@
         "9.9.9.9": {
           "canonical_name": "nflst.youtube.com",
           "ipv4": [
-            "142.250.189.110"
+            "142.251.214.206"
           ],
           "status": "OK"
         }
@@ -1009,13 +1028,13 @@
       "hostname": "payments.youtube.com",
       "ipv4": [
         "74.125.69.92",
-        "142.250.152.92",
+        "173.194.193.92",
         "173.194.195.92"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1030,14 +1049,14 @@
         "8.8.8.8": {
           "canonical_name": "payments.youtube.com",
           "ipv4": [
-            "142.250.152.92"
+            "74.125.69.92"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "payments.youtube.com",
           "ipv4": [
-            "74.125.69.92"
+            "173.194.193.92"
           ],
           "status": "OK"
         }
@@ -1056,14 +1075,14 @@
       "first_seen": "2026-08-21T08:21:34Z",
       "hostname": "prefmgr-dev.youtube.com",
       "ipv4": [
+        "74.125.201.129",
         "108.177.121.129",
-        "172.253.156.129",
-        "173.194.195.129"
+        "142.251.177.129"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1078,14 +1097,14 @@
         "8.8.8.8": {
           "canonical_name": "prefmgr-dev.youtube.com",
           "ipv4": [
-            "173.194.195.129"
+            "74.125.201.129"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "prefmgr-dev.youtube.com",
           "ipv4": [
-            "172.253.156.129"
+            "142.251.177.129"
           ],
           "status": "OK"
         }
@@ -1104,14 +1123,14 @@
       "first_seen": "2026-08-21T08:21:34Z",
       "hostname": "prefmgr-staging.youtube.com",
       "ipv4": [
-        "74.125.129.129",
-        "173.194.192.129",
+        "142.250.112.129",
+        "173.194.64.129",
         "173.194.206.129"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1126,14 +1145,14 @@
         "8.8.8.8": {
           "canonical_name": "prefmgr-staging.youtube.com",
           "ipv4": [
-            "173.194.192.129"
+            "173.194.64.129"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "prefmgr-staging.youtube.com",
           "ipv4": [
-            "74.125.129.129"
+            "142.250.112.129"
           ],
           "status": "OK"
         }
@@ -1154,10 +1173,10 @@
       "ipv4": [
         "74.125.104.198"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1208,10 +1227,10 @@
       "ipv4": [
         "74.125.104.230"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1262,10 +1281,10 @@
       "ipv4": [
         "74.125.7.113"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1316,10 +1335,10 @@
       "ipv4": [
         "74.125.104.199"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1370,10 +1389,10 @@
       "ipv4": [
         "74.125.104.231"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1415,21 +1434,45 @@
       "status": "active"
     },
     "r2---sn-tn.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "r2.sn-tn.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "r2---sn-tn.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "74.125.7.114"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "r2.sn-tn.googlevideo.com",
+          "ipv4": [
+            "74.125.7.114"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "r2.sn-tn.googlevideo.com",
+          "ipv4": [
+            "74.125.7.114"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "r2.sn-tn.googlevideo.com",
+          "ipv4": [
+            "74.125.7.114"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "ebc0cec386f8c98a689cbd7ec18d598ee229b11a939a4b88369b420dc5d93f02",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -1442,7 +1485,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "r3---sn-ixh7rn76.googlevideo.com": {
       "canonical_name": "r3.sn-ixh7rn76.googlevideo.com",
@@ -1454,10 +1497,10 @@
       "ipv4": [
         "74.125.104.200"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1508,10 +1551,10 @@
       "ipv4": [
         "74.125.104.232"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1562,10 +1605,10 @@
       "ipv4": [
         "74.125.104.201"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1616,10 +1659,10 @@
       "ipv4": [
         "74.125.104.233"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1670,10 +1713,10 @@
       "ipv4": [
         "173.194.151.197"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1724,10 +1767,10 @@
       "ipv4": [
         "74.125.104.202"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1778,10 +1821,10 @@
       "ipv4": [
         "74.125.104.234"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1831,18 +1874,18 @@
       "hostname": "redirector.googlevideo.com",
       "ipv4": [
         "142.250.177.238",
-        "142.250.217.110",
-        "173.194.64.100",
-        "173.194.64.101",
-        "173.194.64.102",
-        "173.194.64.113",
-        "173.194.64.138",
-        "173.194.64.139"
+        "142.251.41.142",
+        "173.194.206.100",
+        "173.194.206.101",
+        "173.194.206.102",
+        "173.194.206.113",
+        "173.194.206.138",
+        "173.194.206.139"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1850,26 +1893,26 @@
         "1.1.1.1": {
           "canonical_name": "redirector.googlevideo.com",
           "ipv4": [
-            "142.250.217.110"
+            "142.250.177.238"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "redirector.googlevideo.com",
           "ipv4": [
-            "173.194.64.100",
-            "173.194.64.101",
-            "173.194.64.102",
-            "173.194.64.113",
-            "173.194.64.138",
-            "173.194.64.139"
+            "173.194.206.100",
+            "173.194.206.101",
+            "173.194.206.102",
+            "173.194.206.113",
+            "173.194.206.138",
+            "173.194.206.139"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "redirector.googlevideo.com",
           "ipv4": [
-            "142.250.177.238"
+            "142.251.41.142"
           ],
           "status": "OK"
         }
@@ -1898,10 +1941,10 @@
       "ipv4": [
         "173.194.164.81"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1952,10 +1995,10 @@
       "ipv4": [
         "173.194.160.129"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2006,10 +2049,10 @@
       "ipv4": [
         "172.217.133.198"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2060,10 +2103,10 @@
       "ipv4": [
         "74.125.173.230"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2114,10 +2157,10 @@
       "ipv4": [
         "74.125.110.166"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2168,10 +2211,10 @@
       "ipv4": [
         "74.125.110.134"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2214,18 +2257,18 @@
     },
     "rr1---sn-5hne6n6l.googlevideo.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 59,
+      "consecutive_negative_checks": 60,
       "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-10-26T22:36:30Z",
       "hostname": "rr1---sn-5hne6n6l.googlevideo.com",
       "ipv4": [],
-      "last_check": "2026-12-03T07:00:56Z",
-      "last_failure": "2026-12-03T07:00:56Z",
-      "last_negative": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
+      "last_failure": "2026-12-04T07:50:19Z",
+      "last_negative": "2026-12-04T07:50:19Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-11-04T14:24:24Z",
-      "negative_observations": 59,
+      "negative_observations": 60,
       "negative_since": "2026-11-04T23:37:29Z",
       "quarantined_at": "2026-11-12T00:34:53Z",
       "resolver_results": {
@@ -2266,10 +2309,10 @@
       "ipv4": [
         "172.217.132.70"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2320,10 +2363,10 @@
       "ipv4": [
         "172.217.132.102"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2374,10 +2417,10 @@
       "ipv4": [
         "74.125.100.70"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2420,18 +2463,18 @@
     },
     "rr1---sn-5hnednss.googlevideo.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 24,
+      "consecutive_negative_checks": 25,
       "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-11-03T00:54:36Z",
       "hostname": "rr1---sn-5hnednss.googlevideo.com",
       "ipv4": [],
-      "last_check": "2026-12-03T07:00:56Z",
-      "last_failure": "2026-12-03T07:00:56Z",
-      "last_negative": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
+      "last_failure": "2026-12-04T07:50:19Z",
+      "last_negative": "2026-12-04T07:50:19Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-11-19T20:28:50Z",
-      "negative_observations": 24,
+      "negative_observations": 25,
       "negative_since": "2026-11-20T07:03:54Z",
       "quarantined_at": "2026-11-27T08:15:57Z",
       "resolver_results": {
@@ -2507,21 +2550,45 @@
       "status": "expired"
     },
     "rr1---sn-5hnekn76.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "rr1.sn-5hnekn76.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "rr1---sn-5hnekn76.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "209.85.226.6"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "rr1.sn-5hnekn76.googlevideo.com",
+          "ipv4": [
+            "209.85.226.6"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "rr1.sn-5hnekn76.googlevideo.com",
+          "ipv4": [
+            "209.85.226.6"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "rr1.sn-5hnekn76.googlevideo.com",
+          "ipv4": [
+            "209.85.226.6"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "ca04e7418a73e1fcb4be157070a35770322257d1fe38241a0cfedd3019603ccc",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -2534,7 +2601,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "rr1---sn-5hnekn7l.googlevideo.com": {
       "canonical_name": "rr1.sn-5hnekn7l.googlevideo.com",
@@ -2546,10 +2613,10 @@
       "ipv4": [
         "74.125.100.6"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2600,10 +2667,10 @@
       "ipv4": [
         "173.194.151.65"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2654,10 +2721,10 @@
       "ipv4": [
         "74.125.111.113"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2708,10 +2775,10 @@
       "ipv4": [
         "173.194.164.209"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2762,10 +2829,10 @@
       "ipv4": [
         "173.194.151.225"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2816,10 +2883,10 @@
       "ipv4": [
         "173.194.151.193"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2870,10 +2937,10 @@
       "ipv4": [
         "74.125.104.134"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2924,10 +2991,10 @@
       "ipv4": [
         "74.125.153.230"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2978,10 +3045,10 @@
       "ipv4": [
         "87.245.216.172"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3032,10 +3099,10 @@
       "ipv4": [
         "87.245.220.76"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3086,10 +3153,10 @@
       "ipv4": [
         "87.245.220.140"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3140,10 +3207,10 @@
       "ipv4": [
         "87.245.221.44"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3194,10 +3261,10 @@
       "ipv4": [
         "87.245.223.44"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3248,10 +3315,10 @@
       "ipv4": [
         "87.245.222.236"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3302,10 +3369,10 @@
       "ipv4": [
         "74.125.104.198"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3356,10 +3423,10 @@
       "ipv4": [
         "74.125.104.230"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3410,10 +3477,10 @@
       "ipv4": [
         "74.125.100.225"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3464,10 +3531,10 @@
       "ipv4": [
         "74.125.8.129"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3518,10 +3585,10 @@
       "ipv4": [
         "172.217.132.225"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3572,10 +3639,10 @@
       "ipv4": [
         "209.85.226.145"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3626,10 +3693,10 @@
       "ipv4": [
         "173.194.153.161"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3680,10 +3747,10 @@
       "ipv4": [
         "209.85.226.65"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3725,21 +3792,45 @@
       "status": "active"
     },
     "rr1---sn-u15hn5-5a.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "rr1.sn-u15hn5-5a.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "rr1---sn-u15hn5-5a.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "74.125.8.97"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "rr1.sn-u15hn5-5a.googlevideo.com",
+          "ipv4": [
+            "74.125.8.97"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "rr1.sn-u15hn5-5a.googlevideo.com",
+          "ipv4": [
+            "74.125.8.97"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "rr1.sn-u15hn5-5a.googlevideo.com",
+          "ipv4": [
+            "74.125.8.97"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "03923c1a9e4341af04c73ec80102789fefbf329bc0d267f4211548a0a1bc046c",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -3752,7 +3843,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "rr1---sn-u15hn5-5m.googlevideo.com": {
       "canonical_name": "rr1.sn-u15hn5-5m.googlevideo.com",
@@ -3764,10 +3855,10 @@
       "ipv4": [
         "209.85.226.97"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3818,10 +3909,10 @@
       "ipv4": [
         "74.125.8.81"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3872,10 +3963,10 @@
       "ipv4": [
         "173.194.153.33"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3926,10 +4017,10 @@
       "ipv4": [
         "173.194.153.193"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3980,10 +4071,10 @@
       "ipv4": [
         "173.194.153.225"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4025,21 +4116,45 @@
       "status": "active"
     },
     "rr2---sn-2of5f5-5i.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "rr2.sn-2of5f5-5i.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "rr2---sn-2of5f5-5i.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "173.194.163.66"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "rr2.sn-2of5f5-5i.googlevideo.com",
+          "ipv4": [
+            "173.194.163.66"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "rr2.sn-2of5f5-5i.googlevideo.com",
+          "ipv4": [
+            "173.194.163.66"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "rr2.sn-2of5f5-5i.googlevideo.com",
+          "ipv4": [
+            "173.194.163.66"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "56488056933baabb76258d87f17147f67e75971a0d9f524d1d50b38b9bf96615",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -4052,7 +4167,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "rr2---sn-2of5f5-5p.googlevideo.com": {
       "canonical_name": "rr2.sn-2of5f5-5p.googlevideo.com",
@@ -4064,10 +4179,10 @@
       "ipv4": [
         "173.194.19.130"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4118,10 +4233,10 @@
       "ipv4": [
         "173.194.18.231"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4164,18 +4279,18 @@
     },
     "rr2---sn-5hne6n6l.googlevideo.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 58,
+      "consecutive_negative_checks": 59,
       "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-09-17T09:57:07Z",
       "hostname": "rr2---sn-5hne6n6l.googlevideo.com",
       "ipv4": [],
-      "last_check": "2026-12-03T07:00:56Z",
-      "last_failure": "2026-12-03T07:00:56Z",
-      "last_negative": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
+      "last_failure": "2026-12-04T07:50:19Z",
+      "last_negative": "2026-12-04T07:50:19Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-11-04T23:37:29Z",
-      "negative_observations": 58,
+      "negative_observations": 59,
       "negative_since": "2026-11-05T06:36:07Z",
       "quarantined_at": "2026-11-12T15:03:55Z",
       "resolver_results": {
@@ -4216,10 +4331,10 @@
       "ipv4": [
         "172.217.132.103"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4270,10 +4385,10 @@
       "ipv4": [
         "74.125.100.199"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4316,18 +4431,18 @@
     },
     "rr2---sn-5hnednss.googlevideo.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 24,
+      "consecutive_negative_checks": 25,
       "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-11-05T19:52:50Z",
       "hostname": "rr2---sn-5hnednss.googlevideo.com",
       "ipv4": [],
-      "last_check": "2026-12-03T07:00:56Z",
-      "last_failure": "2026-12-03T07:00:56Z",
-      "last_negative": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
+      "last_failure": "2026-12-04T07:50:19Z",
+      "last_negative": "2026-12-04T07:50:19Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-11-19T20:28:50Z",
-      "negative_observations": 24,
+      "negative_observations": 25,
       "negative_since": "2026-11-20T07:03:54Z",
       "quarantined_at": "2026-11-27T08:15:57Z",
       "resolver_results": {
@@ -4359,21 +4474,45 @@
       "status": "quarantine"
     },
     "rr2---sn-5hnekn7l.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "rr2.sn-5hnekn7l.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "rr2---sn-5hnekn7l.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "74.125.100.7"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "rr2.sn-5hnekn7l.googlevideo.com",
+          "ipv4": [
+            "74.125.100.7"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "rr2.sn-5hnekn7l.googlevideo.com",
+          "ipv4": [
+            "74.125.100.7"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "rr2.sn-5hnekn7l.googlevideo.com",
+          "ipv4": [
+            "74.125.100.7"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "47374afafd8aa1b8a8828e53b5d2fb4d622602f9b8c525308a2b488b18cc61d2",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -4386,7 +4525,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "rr2---sn-aj5go5-5i.googlevideo.com": {
       "canonical_name": "rr2.sn-aj5go5-5i.googlevideo.com",
@@ -4398,10 +4537,10 @@
       "ipv4": [
         "173.194.160.162"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4452,10 +4591,10 @@
       "ipv4": [
         "74.125.111.114"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4506,10 +4645,10 @@
       "ipv4": [
         "74.125.4.242"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4560,10 +4699,10 @@
       "ipv4": [
         "87.245.216.173"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4614,10 +4753,10 @@
       "ipv4": [
         "87.245.220.77"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4668,10 +4807,10 @@
       "ipv4": [
         "87.245.220.141"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4722,10 +4861,10 @@
       "ipv4": [
         "87.245.221.45"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4776,10 +4915,10 @@
       "ipv4": [
         "87.245.223.45"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4830,10 +4969,10 @@
       "ipv4": [
         "87.245.222.237"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4884,10 +5023,10 @@
       "ipv4": [
         "74.125.110.7"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4938,10 +5077,10 @@
       "ipv4": [
         "74.125.104.199"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4992,10 +5131,10 @@
       "ipv4": [
         "74.125.104.231"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5037,21 +5176,45 @@
       "status": "active"
     },
     "rr2---sn-oj5hn5-50.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "rr2.sn-oj5hn5-50.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "rr2---sn-oj5hn5-50.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "172.217.132.242"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "rr2.sn-oj5hn5-50.googlevideo.com",
+          "ipv4": [
+            "172.217.132.242"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "rr2.sn-oj5hn5-50.googlevideo.com",
+          "ipv4": [
+            "172.217.132.242"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "rr2.sn-oj5hn5-50.googlevideo.com",
+          "ipv4": [
+            "172.217.132.242"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "54a39a811eef5a05e95e257dcfaf27754b982d864c80d342fd88bcb4523d41f9",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -5064,7 +5227,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "rr2---sn-oj5hn5-5f.googlevideo.com": {
       "canonical_name": "rr2.sn-oj5hn5-5f.googlevideo.com",
@@ -5076,10 +5239,10 @@
       "ipv4": [
         "74.125.8.130"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5130,10 +5293,10 @@
       "ipv4": [
         "172.217.132.226"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5184,10 +5347,10 @@
       "ipv4": [
         "173.194.153.66"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5238,10 +5401,10 @@
       "ipv4": [
         "173.194.153.98"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5292,10 +5455,10 @@
       "ipv4": [
         "74.125.100.162"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5346,10 +5509,10 @@
       "ipv4": [
         "209.85.226.146"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5400,10 +5563,10 @@
       "ipv4": [
         "74.125.8.66"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5445,21 +5608,45 @@
       "status": "active"
     },
     "rr2---sn-u15hn5-59.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "rr2.sn-u15hn5-59.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "rr2---sn-u15hn5-59.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "209.85.226.66"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "rr2.sn-u15hn5-59.googlevideo.com",
+          "ipv4": [
+            "209.85.226.66"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "rr2.sn-u15hn5-59.googlevideo.com",
+          "ipv4": [
+            "209.85.226.66"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "rr2.sn-u15hn5-59.googlevideo.com",
+          "ipv4": [
+            "209.85.226.66"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "088a40cb9ccc0a3f7cbd7d94772f3d8501c776a6f7568b5bdf9c7da3f7b0f2fc",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -5472,7 +5659,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "rr2---sn-u15hn5-5m.googlevideo.com": {
       "canonical_name": "rr2.sn-u15hn5-5m.googlevideo.com",
@@ -5484,10 +5671,10 @@
       "ipv4": [
         "209.85.226.98"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5538,10 +5725,10 @@
       "ipv4": [
         "74.125.8.82"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5592,10 +5779,10 @@
       "ipv4": [
         "173.194.153.130"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5646,10 +5833,10 @@
       "ipv4": [
         "173.194.153.194"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5700,10 +5887,10 @@
       "ipv4": [
         "173.194.153.226"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5745,21 +5932,45 @@
       "status": "active"
     },
     "rr3---sn-2of5f5-5p.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "rr3.sn-2of5f5-5p.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "rr3---sn-2of5f5-5p.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "173.194.19.131"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "rr3.sn-2of5f5-5p.googlevideo.com",
+          "ipv4": [
+            "173.194.19.131"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "rr3.sn-2of5f5-5p.googlevideo.com",
+          "ipv4": [
+            "173.194.19.131"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "rr3.sn-2of5f5-5p.googlevideo.com",
+          "ipv4": [
+            "173.194.19.131"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "87291a57f5151780abac2bf248b408032e9a0a65cc447c0b7ee4db1fb23cca12",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -5772,24 +5983,48 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "rr3---sn-2oi5h5-54.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "rr3.sn-2oi5h5-54.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "rr3---sn-2oi5h5-54.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "173.194.164.83"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "rr3.sn-2oi5h5-54.googlevideo.com",
+          "ipv4": [
+            "173.194.164.83"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "rr3.sn-2oi5h5-54.googlevideo.com",
+          "ipv4": [
+            "173.194.164.83"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "rr3.sn-2oi5h5-54.googlevideo.com",
+          "ipv4": [
+            "173.194.164.83"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "27b21f3f12a46cd162d93399f9e3bcaed85b45d2d4cec66314195bc2db237a6f",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -5802,7 +6037,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "rr3---sn-2oi5h5-5j.googlevideo.com": {
       "canonical_name": "rr3.sn-2oi5h5-5j.googlevideo.com",
@@ -5814,10 +6049,10 @@
       "ipv4": [
         "173.194.160.131"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5868,10 +6103,10 @@
       "ipv4": [
         "74.125.110.168"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5922,10 +6157,10 @@
       "ipv4": [
         "74.125.110.136"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5968,18 +6203,18 @@
     },
     "rr3---sn-5hne6n6l.googlevideo.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 58,
+      "consecutive_negative_checks": 59,
       "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-10-28T22:30:24Z",
       "hostname": "rr3---sn-5hne6n6l.googlevideo.com",
       "ipv4": [],
-      "last_check": "2026-12-03T07:00:56Z",
-      "last_failure": "2026-12-03T07:00:56Z",
-      "last_negative": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
+      "last_failure": "2026-12-04T07:50:19Z",
+      "last_negative": "2026-12-04T07:50:19Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-11-04T23:37:29Z",
-      "negative_observations": 58,
+      "negative_observations": 59,
       "negative_since": "2026-11-05T06:36:07Z",
       "quarantined_at": "2026-11-12T15:03:55Z",
       "resolver_results": {
@@ -6020,10 +6255,10 @@
       "ipv4": [
         "172.217.132.8"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6074,10 +6309,10 @@
       "ipv4": [
         "74.125.100.8"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6128,10 +6363,10 @@
       "ipv4": [
         "173.194.151.67"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6182,10 +6417,10 @@
       "ipv4": [
         "173.194.160.163"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6236,10 +6471,10 @@
       "ipv4": [
         "173.194.164.211"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6290,10 +6525,10 @@
       "ipv4": [
         "173.194.151.195"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6344,10 +6579,10 @@
       "ipv4": [
         "87.245.216.174"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6398,10 +6633,10 @@
       "ipv4": [
         "87.245.220.78"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6452,10 +6687,10 @@
       "ipv4": [
         "87.245.220.142"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6506,10 +6741,10 @@
       "ipv4": [
         "87.245.221.46"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6560,10 +6795,10 @@
       "ipv4": [
         "87.245.222.238"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6614,10 +6849,10 @@
       "ipv4": [
         "74.125.104.200"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6668,10 +6903,10 @@
       "ipv4": [
         "74.125.104.232"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6722,10 +6957,10 @@
       "ipv4": [
         "172.217.132.243"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6776,10 +7011,10 @@
       "ipv4": [
         "74.125.100.227"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6821,21 +7056,45 @@
       "status": "active"
     },
     "rr3---sn-oj5hn5-5f.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "rr3.sn-oj5hn5-5f.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "rr3---sn-oj5hn5-5f.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "74.125.8.131"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "rr3.sn-oj5hn5-5f.googlevideo.com",
+          "ipv4": [
+            "74.125.8.131"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "rr3.sn-oj5hn5-5f.googlevideo.com",
+          "ipv4": [
+            "74.125.8.131"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "rr3.sn-oj5hn5-5f.googlevideo.com",
+          "ipv4": [
+            "74.125.8.131"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "e8fa868f6065f2b4aca26fb8c3a0adb10634cd44dc62f45b4a22a1e634dcdc95",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -6848,7 +7107,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "rr3---sn-oj5hn5-5g.googlevideo.com": {
       "canonical_name": "rr3.sn-oj5hn5-5g.googlevideo.com",
@@ -6860,10 +7119,10 @@
       "ipv4": [
         "172.217.132.227"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6914,10 +7173,10 @@
       "ipv4": [
         "173.194.153.67"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6968,10 +7227,10 @@
       "ipv4": [
         "173.194.153.99"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7022,10 +7281,10 @@
       "ipv4": [
         "74.125.100.163"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7076,10 +7335,10 @@
       "ipv4": [
         "173.194.153.163"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7130,10 +7389,10 @@
       "ipv4": [
         "74.125.8.67"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7184,10 +7443,10 @@
       "ipv4": [
         "74.125.8.99"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7238,10 +7497,10 @@
       "ipv4": [
         "209.85.226.131"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7292,10 +7551,10 @@
       "ipv4": [
         "209.85.226.99"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7346,10 +7605,10 @@
       "ipv4": [
         "74.125.8.83"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7400,10 +7659,10 @@
       "ipv4": [
         "173.194.153.131"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7445,21 +7704,45 @@
       "status": "active"
     },
     "rr3---sn-u15hn5-cc.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "rr3.sn-u15hn5-cc.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "rr3---sn-u15hn5-cc.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "173.194.153.227"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "rr3.sn-u15hn5-cc.googlevideo.com",
+          "ipv4": [
+            "173.194.153.227"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "rr3.sn-u15hn5-cc.googlevideo.com",
+          "ipv4": [
+            "173.194.153.227"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "rr3.sn-u15hn5-cc.googlevideo.com",
+          "ipv4": [
+            "173.194.153.227"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "1765cd3d424f982c8bcb33d42380916f66c7d91713e620d741df9a9df28d6005",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -7472,7 +7755,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "rr4---sn-2of5f5-5i.googlevideo.com": {
       "canonical_name": "rr4.sn-2of5f5-5i.googlevideo.com",
@@ -7484,10 +7767,10 @@
       "ipv4": [
         "173.194.163.68"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7529,21 +7812,45 @@
       "status": "active"
     },
     "rr4---sn-2oi5h5-54.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "rr4.sn-2oi5h5-54.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "rr4---sn-2oi5h5-54.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "173.194.164.84"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "rr4.sn-2oi5h5-54.googlevideo.com",
+          "ipv4": [
+            "173.194.164.84"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "rr4.sn-2oi5h5-54.googlevideo.com",
+          "ipv4": [
+            "173.194.164.84"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "rr4.sn-2oi5h5-54.googlevideo.com",
+          "ipv4": [
+            "173.194.164.84"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "ee26b38a6b85e37aff20706fb3b472381ac910e4f22d5bacf56f496f36dcc482",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -7556,7 +7863,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "rr4---sn-4g5ednss.googlevideo.com": {
       "canonical_name": "rr4.sn-4g5ednss.googlevideo.com",
@@ -7568,10 +7875,10 @@
       "ipv4": [
         "173.194.188.105"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7622,10 +7929,10 @@
       "ipv4": [
         "74.125.100.201"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7668,18 +7975,18 @@
     },
     "rr4---sn-5hnednss.googlevideo.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 24,
+      "consecutive_negative_checks": 25,
       "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-11-03T00:54:36Z",
       "hostname": "rr4---sn-5hnednss.googlevideo.com",
       "ipv4": [],
-      "last_check": "2026-12-03T07:00:56Z",
-      "last_failure": "2026-12-03T07:00:56Z",
-      "last_negative": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
+      "last_failure": "2026-12-04T07:50:19Z",
+      "last_negative": "2026-12-04T07:50:19Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-11-19T20:28:50Z",
-      "negative_observations": 24,
+      "negative_observations": 25,
       "negative_since": "2026-11-20T07:03:54Z",
       "quarantined_at": "2026-11-27T08:15:57Z",
       "resolver_results": {
@@ -7720,10 +8027,10 @@
       "ipv4": [
         "209.85.226.9"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7774,10 +8081,10 @@
       "ipv4": [
         "209.85.226.41"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7828,10 +8135,10 @@
       "ipv4": [
         "74.125.100.41"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7882,10 +8189,10 @@
       "ipv4": [
         "74.125.100.105"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7936,10 +8243,10 @@
       "ipv4": [
         "173.194.151.68"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7990,10 +8297,10 @@
       "ipv4": [
         "173.194.160.164"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8044,10 +8351,10 @@
       "ipv4": [
         "173.194.164.212"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8098,10 +8405,10 @@
       "ipv4": [
         "74.125.111.132"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8152,10 +8459,10 @@
       "ipv4": [
         "173.194.151.228"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8206,10 +8513,10 @@
       "ipv4": [
         "173.194.151.196"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8251,21 +8558,45 @@
       "status": "active"
     },
     "rr4---sn-f5f7kn7e.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "rr4.sn-f5f7kn7e.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "rr4---sn-f5f7kn7e.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "74.125.104.137"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "rr4.sn-f5f7kn7e.googlevideo.com",
+          "ipv4": [
+            "74.125.104.137"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "rr4.sn-f5f7kn7e.googlevideo.com",
+          "ipv4": [
+            "74.125.104.137"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "rr4.sn-f5f7kn7e.googlevideo.com",
+          "ipv4": [
+            "74.125.104.137"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "df3cd27eb244fee7845e1416155bc1bc4b0f582b5a2147b671cc0c5d1c8b1aaf",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -8278,7 +8609,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "rr4---sn-f5f7lnl7.googlevideo.com": {
       "canonical_name": "rr4.sn-f5f7lnl7.googlevideo.com",
@@ -8290,10 +8621,10 @@
       "ipv4": [
         "74.125.104.169"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8344,10 +8675,10 @@
       "ipv4": [
         "87.245.220.79"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8398,10 +8729,10 @@
       "ipv4": [
         "87.245.220.143"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8452,10 +8783,10 @@
       "ipv4": [
         "74.125.110.9"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8506,10 +8837,10 @@
       "ipv4": [
         "74.125.104.201"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8560,10 +8891,10 @@
       "ipv4": [
         "74.125.104.233"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8605,21 +8936,45 @@
       "status": "active"
     },
     "rr4---sn-oj5hn5-50.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "rr4.sn-oj5hn5-50.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "rr4---sn-oj5hn5-50.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "172.217.132.244"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "rr4.sn-oj5hn5-50.googlevideo.com",
+          "ipv4": [
+            "172.217.132.244"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "rr4.sn-oj5hn5-50.googlevideo.com",
+          "ipv4": [
+            "172.217.132.244"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "rr4.sn-oj5hn5-50.googlevideo.com",
+          "ipv4": [
+            "172.217.132.244"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "7019939aca75a261241bd30fcd49aa74b5912ad9a57165fde35f2c2e5836a71f",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -8632,7 +8987,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "rr4---sn-oj5hn5-59.googlevideo.com": {
       "canonical_name": "rr4.sn-oj5hn5-59.googlevideo.com",
@@ -8644,10 +8999,10 @@
       "ipv4": [
         "209.85.226.164"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8698,10 +9053,10 @@
       "ipv4": [
         "74.125.8.132"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8752,10 +9107,10 @@
       "ipv4": [
         "209.85.226.148"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8806,10 +9161,10 @@
       "ipv4": [
         "74.125.8.68"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8860,10 +9215,10 @@
       "ipv4": [
         "74.125.8.100"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8914,10 +9269,10 @@
       "ipv4": [
         "209.85.226.132"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8968,10 +9323,10 @@
       "ipv4": [
         "209.85.226.100"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9013,21 +9368,45 @@
       "status": "active"
     },
     "rr4---sn-u15hn5-5n.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "rr4.sn-u15hn5-5n.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "rr4---sn-u15hn5-5n.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "74.125.8.84"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "rr4.sn-u15hn5-5n.googlevideo.com",
+          "ipv4": [
+            "74.125.8.84"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "rr4.sn-u15hn5-5n.googlevideo.com",
+          "ipv4": [
+            "74.125.8.84"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "rr4.sn-u15hn5-5n.googlevideo.com",
+          "ipv4": [
+            "74.125.8.84"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "38740bbe30e044c6990a1c4a443c51d3b6f49f505f7d477c99ef06f31e98a609",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -9040,7 +9419,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "rr4---sn-u15hn5-5t.googlevideo.com": {
       "canonical_name": "rr4.sn-u15hn5-5t.googlevideo.com",
@@ -9052,10 +9431,10 @@
       "ipv4": [
         "173.194.153.132"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9106,10 +9485,10 @@
       "ipv4": [
         "173.194.153.36"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9160,10 +9539,10 @@
       "ipv4": [
         "173.194.153.196"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9214,10 +9593,10 @@
       "ipv4": [
         "173.194.5.5"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9259,21 +9638,45 @@
       "status": "active"
     },
     "rr5---sn-2oi5h5-54.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "rr5.sn-2oi5h5-54.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "rr5---sn-2oi5h5-54.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "173.194.164.85"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "rr5.sn-2oi5h5-54.googlevideo.com",
+          "ipv4": [
+            "173.194.164.85"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "rr5.sn-2oi5h5-54.googlevideo.com",
+          "ipv4": [
+            "173.194.164.85"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "rr5.sn-2oi5h5-54.googlevideo.com",
+          "ipv4": [
+            "173.194.164.85"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "de941d5e92ae92501e81fc5b5751fa487d3257dcecf1f3fe04543a15e2abb7c9",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -9286,7 +9689,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "rr5---sn-2oi5h5-5j.googlevideo.com": {
       "canonical_name": "rr5.sn-2oi5h5-5j.googlevideo.com",
@@ -9298,10 +9701,10 @@
       "ipv4": [
         "173.194.160.133"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9352,10 +9755,10 @@
       "ipv4": [
         "74.125.110.170"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9406,10 +9809,10 @@
       "ipv4": [
         "74.125.110.138"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9460,10 +9863,10 @@
       "ipv4": [
         "172.217.132.10"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9506,18 +9909,18 @@
     },
     "rr5---sn-5hnednss.googlevideo.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 24,
+      "consecutive_negative_checks": 25,
       "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-11-04T23:37:29Z",
       "hostname": "rr5---sn-5hnednss.googlevideo.com",
       "ipv4": [],
-      "last_check": "2026-12-03T07:00:56Z",
-      "last_failure": "2026-12-03T07:00:56Z",
-      "last_negative": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
+      "last_failure": "2026-12-04T07:50:19Z",
+      "last_negative": "2026-12-04T07:50:19Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-11-19T20:28:50Z",
-      "negative_observations": 24,
+      "negative_observations": 25,
       "negative_since": "2026-11-20T07:03:54Z",
       "quarantined_at": "2026-11-27T08:15:57Z",
       "resolver_results": {
@@ -9558,10 +9961,10 @@
       "ipv4": [
         "209.85.226.42"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9612,10 +10015,10 @@
       "ipv4": [
         "173.194.151.69"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9666,10 +10069,10 @@
       "ipv4": [
         "74.125.111.117"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9720,10 +10123,10 @@
       "ipv4": [
         "173.194.164.213"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9774,10 +10177,10 @@
       "ipv4": [
         "173.194.151.197"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9828,10 +10231,10 @@
       "ipv4": [
         "74.125.104.170"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9873,21 +10276,45 @@
       "status": "active"
     },
     "rr5---sn-f5fz7n7s.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "rr5.sn-f5fz7n7s.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "rr5---sn-f5fz7n7s.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "74.125.153.42"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "rr5.sn-f5fz7n7s.googlevideo.com",
+          "ipv4": [
+            "74.125.153.42"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "rr5.sn-f5fz7n7s.googlevideo.com",
+          "ipv4": [
+            "74.125.153.42"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "rr5.sn-f5fz7n7s.googlevideo.com",
+          "ipv4": [
+            "74.125.153.42"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "e636cea822033f2f8a85ad8719d573c44cc98178149f5d680553f97a1eb8aa9f",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -9900,7 +10327,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "rr5---sn-gxuo03g-3c2s.googlevideo.com": {
       "canonical_name": "rr5.sn-gxuo03g-3c2s.googlevideo.com",
@@ -9912,10 +10339,10 @@
       "ipv4": [
         "87.245.220.80"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9966,10 +10393,10 @@
       "ipv4": [
         "74.125.110.10"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10020,10 +10447,10 @@
       "ipv4": [
         "173.194.19.106"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10074,10 +10501,10 @@
       "ipv4": [
         "74.125.104.202"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10128,10 +10555,10 @@
       "ipv4": [
         "74.125.104.234"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10182,10 +10609,10 @@
       "ipv4": [
         "209.85.226.165"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10236,10 +10663,10 @@
       "ipv4": [
         "74.125.100.229"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10290,10 +10717,10 @@
       "ipv4": [
         "172.217.132.229"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10344,10 +10771,10 @@
       "ipv4": [
         "209.85.226.149"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10398,10 +10825,10 @@
       "ipv4": [
         "74.125.8.69"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10443,21 +10870,45 @@
       "status": "active"
     },
     "rr5---sn-u15hn5-5a.googlevideo.com": {
-      "canonical_name": null,
+      "canonical_name": "rr5.sn-u15hn5-5a.googlevideo.com",
       "consecutive_negative_checks": 0,
-      "ever_validated": false,
+      "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-03T07:00:56Z",
       "hostname": "rr5---sn-u15hn5-5a.googlevideo.com",
-      "ipv4": [],
-      "last_check": null,
+      "ipv4": [
+        "74.125.8.101"
+      ],
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
-      "last_result": "UNTESTED",
-      "last_success": null,
+      "last_result": "OK",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
-      "resolver_results": {},
+      "resolver_results": {
+        "1.1.1.1": {
+          "canonical_name": "rr5.sn-u15hn5-5a.googlevideo.com",
+          "ipv4": [
+            "74.125.8.101"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "rr5.sn-u15hn5-5a.googlevideo.com",
+          "ipv4": [
+            "74.125.8.101"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "rr5.sn-u15hn5-5a.googlevideo.com",
+          "ipv4": [
+            "74.125.8.101"
+          ],
+          "status": "OK"
+        }
+      },
       "runtime_promotion": {
         "candidate_id": "bcc177fc1fd95320fb80c200a5bd02f1720b5ad2639a27fa5638a32c34c6bc51",
         "promoted_at": "2026-12-03T07:00:56Z",
@@ -10470,7 +10921,7 @@
       "sources": [
         "runtime_candidate_exact_promotion:v1"
       ],
-      "status": "pending"
+      "status": "active"
     },
     "rr5---sn-u15hn5-5h.googlevideo.com": {
       "canonical_name": "rr5.sn-u15hn5-5h.googlevideo.com",
@@ -10482,10 +10933,10 @@
       "ipv4": [
         "209.85.226.133"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10536,10 +10987,10 @@
       "ipv4": [
         "74.125.8.85"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10590,10 +11041,10 @@
       "ipv4": [
         "74.125.8.117"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10644,10 +11095,10 @@
       "ipv4": [
         "80.77.169.209"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10698,10 +11149,10 @@
       "ipv4": [
         "87.245.220.81"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10752,10 +11203,10 @@
       "ipv4": [
         "87.245.220.82"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10806,10 +11257,10 @@
       "ipv4": [
         "87.245.220.83"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10860,13 +11311,12 @@
       "ipv4": [
         "74.125.69.134",
         "74.125.132.134",
-        "142.250.125.134",
         "142.250.177.76",
         "142.250.177.236",
+        "142.250.188.172",
         "142.250.189.108",
         "142.250.189.140",
         "142.250.217.108",
-        "142.251.32.12",
         "142.251.34.236",
         "142.251.41.76",
         "142.251.41.140",
@@ -10874,17 +11324,21 @@
         "142.251.210.204",
         "142.251.210.236",
         "142.251.211.12",
+        "142.251.211.44",
         "142.251.214.76",
-        "173.194.194.134",
+        "142.251.214.204",
+        "172.217.214.134",
+        "173.194.42.134",
+        "173.194.192.134",
+        "173.194.193.134",
         "173.194.206.134",
-        "192.178.129.134",
         "192.178.209.134",
         "209.85.145.134"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10894,17 +11348,18 @@
           "ipv4": [
             "142.250.177.76",
             "142.250.177.236",
+            "142.250.188.172",
             "142.250.189.108",
-            "142.250.189.140",
             "142.250.217.108",
-            "142.251.32.12",
             "142.251.34.236",
             "142.251.41.76",
             "142.251.41.140",
             "142.251.210.108",
             "142.251.210.204",
             "142.251.210.236",
-            "142.251.211.12"
+            "142.251.211.12",
+            "142.251.214.76",
+            "142.251.214.204"
           ],
           "status": "OK"
         },
@@ -10913,10 +11368,11 @@
           "ipv4": [
             "74.125.69.134",
             "74.125.132.134",
-            "142.250.125.134",
-            "173.194.194.134",
+            "172.217.214.134",
+            "173.194.42.134",
+            "173.194.192.134",
+            "173.194.193.134",
             "173.194.206.134",
-            "192.178.129.134",
             "192.178.209.134",
             "209.85.145.134"
           ],
@@ -10926,16 +11382,17 @@
           "canonical_name": "rtmps.youtube.com",
           "ipv4": [
             "142.250.177.76",
+            "142.250.177.236",
+            "142.250.188.172",
             "142.250.189.108",
             "142.250.189.140",
             "142.250.217.108",
-            "142.251.32.12",
+            "142.251.34.236",
             "142.251.41.76",
             "142.251.41.140",
-            "142.251.210.108",
-            "142.251.210.204",
             "142.251.210.236",
             "142.251.211.12",
+            "142.251.211.44",
             "142.251.214.76"
           ],
           "status": "OK"
@@ -10964,10 +11421,10 @@
         "142.251.156.6",
         "142.251.157.6"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -11037,19 +11494,19 @@
       "first_seen": "2026-08-30T01:13:28Z",
       "hostname": "suggestqueries-clients6.youtube.com",
       "ipv4": [
-        "142.250.177.78",
-        "142.251.210.238",
-        "209.85.145.100",
-        "209.85.145.101",
-        "209.85.145.102",
-        "209.85.145.113",
-        "209.85.145.138",
-        "209.85.145.139"
+        "74.125.69.100",
+        "74.125.69.101",
+        "74.125.69.102",
+        "74.125.69.113",
+        "74.125.69.138",
+        "74.125.69.139",
+        "142.250.217.110",
+        "142.251.210.238"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -11064,19 +11521,19 @@
         "8.8.8.8": {
           "canonical_name": "suggestqueries-clients6.youtube.com",
           "ipv4": [
-            "209.85.145.100",
-            "209.85.145.101",
-            "209.85.145.102",
-            "209.85.145.113",
-            "209.85.145.138",
-            "209.85.145.139"
+            "74.125.69.100",
+            "74.125.69.101",
+            "74.125.69.102",
+            "74.125.69.113",
+            "74.125.69.138",
+            "74.125.69.139"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "suggestqueries-clients6.youtube.com",
           "ipv4": [
-            "142.250.177.78"
+            "142.250.217.110"
           ],
           "status": "OK"
         }
@@ -11103,15 +11560,15 @@
       "first_seen": "2026-08-21T08:21:34Z",
       "hostname": "upload.youtube.com",
       "ipv4": [
-        "108.177.121.116",
-        "108.177.121.117",
-        "142.250.177.239",
-        "142.251.34.239"
+        "142.251.210.111",
+        "142.251.210.239",
+        "192.178.209.116",
+        "192.178.209.117"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -11119,22 +11576,22 @@
         "1.1.1.1": {
           "canonical_name": "yt-video-upload.l.google.com",
           "ipv4": [
-            "142.251.34.239"
+            "142.251.210.111"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "yt-video-upload.l.google.com",
           "ipv4": [
-            "108.177.121.116",
-            "108.177.121.117"
+            "192.178.209.116",
+            "192.178.209.117"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "yt-video-upload.l.google.com",
           "ipv4": [
-            "142.250.177.239"
+            "142.251.210.239"
           ],
           "status": "OK"
         }
@@ -11147,18 +11604,18 @@
     },
     "uploads.stage.gdata.youtube.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 57,
+      "consecutive_negative_checks": 58,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T08:21:34Z",
       "hostname": "uploads.stage.gdata.youtube.com",
       "ipv4": [],
-      "last_check": "2026-12-03T07:00:56Z",
-      "last_failure": "2026-12-03T07:00:56Z",
-      "last_negative": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
+      "last_failure": "2026-12-04T07:50:19Z",
+      "last_negative": "2026-12-04T07:50:19Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 57,
+      "negative_observations": 58,
       "negative_since": "2026-11-05T19:52:50Z",
       "quarantined_at": "2026-11-12T23:31:36Z",
       "resolver_results": {
@@ -11183,18 +11640,18 @@
     },
     "usercontent.youtube.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 57,
+      "consecutive_negative_checks": 58,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T08:21:34Z",
       "hostname": "usercontent.youtube.com",
       "ipv4": [],
-      "last_check": "2026-12-03T07:00:56Z",
-      "last_failure": "2026-12-03T07:00:56Z",
-      "last_negative": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
+      "last_failure": "2026-12-04T07:50:19Z",
+      "last_negative": "2026-12-04T07:50:19Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 57,
+      "negative_observations": 58,
       "negative_since": "2026-11-05T19:52:50Z",
       "quarantined_at": "2026-11-12T23:31:36Z",
       "resolver_results": {
@@ -11225,19 +11682,19 @@
       "first_seen": "2026-08-21T08:21:34Z",
       "hostname": "www.creatoracademy.youtube.com",
       "ipv4": [
-        "142.250.217.110",
-        "142.251.41.142",
-        "192.178.210.100",
-        "192.178.210.101",
-        "192.178.210.102",
-        "192.178.210.113",
-        "192.178.210.138",
-        "192.178.210.139"
+        "142.250.189.110",
+        "142.251.183.100",
+        "142.251.183.101",
+        "142.251.183.102",
+        "142.251.183.113",
+        "142.251.183.138",
+        "142.251.183.139",
+        "142.251.214.78"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -11245,26 +11702,26 @@
         "1.1.1.1": {
           "canonical_name": "www.creatoracademy.youtube.com",
           "ipv4": [
-            "142.251.41.142"
+            "142.250.189.110"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "www.creatoracademy.youtube.com",
           "ipv4": [
-            "192.178.210.100",
-            "192.178.210.101",
-            "192.178.210.102",
-            "192.178.210.113",
-            "192.178.210.138",
-            "192.178.210.139"
+            "142.251.183.100",
+            "142.251.183.101",
+            "142.251.183.102",
+            "142.251.183.113",
+            "142.251.183.138",
+            "142.251.183.139"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "www.creatoracademy.youtube.com",
           "ipv4": [
-            "142.250.217.110"
+            "142.251.214.78"
           ],
           "status": "OK"
         }
@@ -11283,24 +11740,19 @@
       "first_seen": "2026-08-21T08:21:34Z",
       "hostname": "www.nflst.youtube.com",
       "ipv4": [
-        "142.250.217.110",
-        "192.178.220.100",
-        "192.178.220.101",
-        "192.178.220.102",
-        "192.178.220.113",
-        "192.178.220.138",
-        "192.178.220.139",
-        "209.85.145.100",
-        "209.85.145.101",
-        "209.85.145.102",
-        "209.85.145.113",
-        "209.85.145.138",
-        "209.85.145.139"
+        "142.251.210.206",
+        "142.251.211.14",
+        "209.85.200.100",
+        "209.85.200.101",
+        "209.85.200.102",
+        "209.85.200.113",
+        "209.85.200.138",
+        "209.85.200.139"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -11308,31 +11760,26 @@
         "1.1.1.1": {
           "canonical_name": "www.nflst.youtube.com",
           "ipv4": [
-            "142.250.217.110"
+            "142.251.210.206"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "www.nflst.youtube.com",
           "ipv4": [
-            "209.85.145.100",
-            "209.85.145.101",
-            "209.85.145.102",
-            "209.85.145.113",
-            "209.85.145.138",
-            "209.85.145.139"
+            "209.85.200.100",
+            "209.85.200.101",
+            "209.85.200.102",
+            "209.85.200.113",
+            "209.85.200.138",
+            "209.85.200.139"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "www.nflst.youtube.com",
           "ipv4": [
-            "192.178.220.100",
-            "192.178.220.101",
-            "192.178.220.102",
-            "192.178.220.113",
-            "192.178.220.138",
-            "192.178.220.139"
+            "142.251.211.14"
           ],
           "status": "OK"
         }
@@ -11351,40 +11798,57 @@
       "first_seen": "2026-08-21T07:50:39Z",
       "hostname": "www.youtube-nocookie.com",
       "ipv4": [
-        "64.233.181.91",
-        "64.233.181.190",
-        "74.125.69.136",
-        "142.250.125.93",
+        "74.125.126.91",
+        "74.125.126.190",
+        "74.125.132.91",
+        "74.125.132.93",
+        "74.125.132.136",
+        "108.177.121.93",
+        "142.250.113.91",
+        "142.250.113.93",
+        "142.250.113.190",
+        "142.250.114.93",
+        "142.250.115.91",
+        "142.250.115.93",
+        "142.250.115.136",
+        "142.250.115.190",
+        "142.250.138.93",
+        "142.250.138.136",
+        "142.250.152.190",
         "142.250.177.78",
         "142.250.177.238",
+        "142.250.188.174",
         "142.250.189.110",
         "142.250.217.110",
-        "142.251.32.14",
         "142.251.34.238",
         "142.251.41.78",
         "142.251.41.142",
-        "142.251.184.91",
-        "142.251.184.190",
+        "142.251.116.93",
+        "142.251.116.136",
+        "142.251.116.190",
         "142.251.210.110",
         "142.251.210.206",
         "142.251.210.238",
         "142.251.211.14",
+        "142.251.211.46",
         "142.251.214.78",
-        "172.253.155.190",
-        "173.194.64.91",
-        "173.194.64.136",
-        "173.194.64.190",
-        "173.194.192.136",
-        "173.194.194.190",
-        "173.194.195.91",
-        "192.178.129.136",
-        "192.178.212.91",
-        "209.85.145.91"
+        "172.217.72.91",
+        "172.217.72.190",
+        "172.217.214.190",
+        "172.253.156.93",
+        "173.194.64.93",
+        "173.194.206.190",
+        "192.178.209.91",
+        "192.178.209.93",
+        "192.178.209.136",
+        "192.178.209.190",
+        "192.178.212.136",
+        "192.179.16.91"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -11394,48 +11858,9 @@
           "ipv4": [
             "142.250.177.78",
             "142.250.177.238",
-            "142.250.189.110",
-            "142.251.32.14",
-            "142.251.34.238",
-            "142.251.41.78",
-            "142.251.41.142",
-            "142.251.210.110",
-            "142.251.210.206",
-            "142.251.210.238",
-            "142.251.211.14"
-          ],
-          "status": "OK"
-        },
-        "8.8.8.8": {
-          "canonical_name": "youtube-ui.l.google.com",
-          "ipv4": [
-            "64.233.181.91",
-            "64.233.181.190",
-            "74.125.69.136",
-            "142.250.125.93",
-            "142.251.184.91",
-            "142.251.184.190",
-            "172.253.155.190",
-            "173.194.64.91",
-            "173.194.64.136",
-            "173.194.64.190",
-            "173.194.192.136",
-            "173.194.194.190",
-            "173.194.195.91",
-            "192.178.129.136",
-            "192.178.212.91",
-            "209.85.145.91"
-          ],
-          "status": "OK"
-        },
-        "9.9.9.9": {
-          "canonical_name": "youtube-ui.l.google.com",
-          "ipv4": [
-            "142.250.177.78",
-            "142.250.177.238",
+            "142.250.188.174",
             "142.250.189.110",
             "142.250.217.110",
-            "142.251.32.14",
             "142.251.34.238",
             "142.251.41.78",
             "142.251.41.142",
@@ -11443,7 +11868,52 @@
             "142.251.210.206",
             "142.251.210.238",
             "142.251.211.14",
+            "142.251.211.46",
             "142.251.214.78"
+          ],
+          "status": "OK"
+        },
+        "8.8.8.8": {
+          "canonical_name": "youtube-ui.l.google.com",
+          "ipv4": [
+            "74.125.126.91",
+            "74.125.126.190",
+            "74.125.132.91",
+            "74.125.132.93",
+            "74.125.132.136",
+            "108.177.121.93",
+            "142.250.152.190",
+            "172.217.214.190",
+            "173.194.64.93",
+            "173.194.206.190",
+            "192.178.209.91",
+            "192.178.209.93",
+            "192.178.209.136",
+            "192.178.209.190",
+            "192.178.212.136",
+            "192.179.16.91"
+          ],
+          "status": "OK"
+        },
+        "9.9.9.9": {
+          "canonical_name": "youtube-ui.l.google.com",
+          "ipv4": [
+            "142.250.113.91",
+            "142.250.113.93",
+            "142.250.113.190",
+            "142.250.114.93",
+            "142.250.115.91",
+            "142.250.115.93",
+            "142.250.115.136",
+            "142.250.115.190",
+            "142.250.138.93",
+            "142.250.138.136",
+            "142.251.116.93",
+            "142.251.116.136",
+            "142.251.116.190",
+            "172.217.72.91",
+            "172.217.72.190",
+            "172.253.156.93"
           ],
           "status": "OK"
         }
@@ -11471,10 +11941,10 @@
         "142.251.156.4",
         "142.251.157.4"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -11536,17 +12006,16 @@
       "first_seen": "2026-08-21T07:50:39Z",
       "hostname": "youtu.be",
       "ipv4": [
-        "142.250.189.110",
-        "142.251.210.206",
-        "209.85.200.91",
-        "209.85.200.93",
-        "209.85.200.136",
-        "209.85.200.190"
+        "142.250.177.238",
+        "192.178.209.91",
+        "192.178.209.93",
+        "192.178.209.136",
+        "192.178.209.190"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -11554,24 +12023,24 @@
         "1.1.1.1": {
           "canonical_name": "youtu.be",
           "ipv4": [
-            "142.251.210.206"
+            "142.250.177.238"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "youtu.be",
           "ipv4": [
-            "209.85.200.91",
-            "209.85.200.93",
-            "209.85.200.136",
-            "209.85.200.190"
+            "192.178.209.91",
+            "192.178.209.93",
+            "192.178.209.136",
+            "192.178.209.190"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "youtu.be",
           "ipv4": [
-            "142.250.189.110"
+            "142.250.177.238"
           ],
           "status": "OK"
         }
@@ -11591,17 +12060,17 @@
       "first_seen": "2026-08-21T07:50:39Z",
       "hostname": "youtube.com",
       "ipv4": [
-        "64.233.179.91",
-        "64.233.179.93",
-        "64.233.179.136",
-        "64.233.179.190",
-        "142.250.177.78",
-        "142.251.210.206"
+        "142.251.41.78",
+        "142.251.210.238",
+        "209.85.145.91",
+        "209.85.145.93",
+        "209.85.145.136",
+        "209.85.145.190"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -11609,24 +12078,24 @@
         "1.1.1.1": {
           "canonical_name": "youtube.com",
           "ipv4": [
-            "142.250.177.78"
+            "142.251.41.78"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "youtube.com",
           "ipv4": [
-            "64.233.179.91",
-            "64.233.179.93",
-            "64.233.179.136",
-            "64.233.179.190"
+            "209.85.145.91",
+            "209.85.145.93",
+            "209.85.145.136",
+            "209.85.145.190"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "youtube.com",
           "ipv4": [
-            "142.251.210.206"
+            "142.251.210.238"
           ],
           "status": "OK"
         }
@@ -11655,10 +12124,10 @@
         "172.217.118.4",
         "172.217.119.4"
       ],
-      "last_check": "2026-12-03T07:00:56Z",
+      "last_check": "2026-12-04T07:50:19Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-03T07:00:56Z",
+      "last_success": "2026-12-04T07:50:19Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -11713,6 +12182,6 @@
       "status": "active"
     }
   },
-  "updated_at": "2026-12-03T07:00:56Z",
+  "updated_at": "2026-12-04T07:50:19Z",
   "version": 2
 }
