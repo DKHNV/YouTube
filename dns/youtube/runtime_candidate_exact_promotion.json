@@ -4098,19 +4098,19 @@
         "enabled": true
       },
       "evidence": {
-        "classification_decision": "observed",
+        "classification_decision": "candidate",
         "classification_reported_exact_dns_present": false,
         "classification_reported_policy_excluded": false,
         "exact_dns_present": false,
         "exact_dns_status": null,
         "feed_present": true,
-        "maturity_state": null,
+        "maturity_state": "tracking",
         "policy_excluded": false,
         "policy_rule": null
       },
       "hostname": "rr3---sn-5hne6nsz.googlevideo.com",
       "mode": "shadow",
-      "reason": "exact_promotion_not_candidate",
+      "reason": "exact_promotion_maturity_not_ready",
       "state": "hold",
       "version": 1
     },
@@ -14129,10 +14129,10 @@
     "eligible": 0,
     "hold": 642
   },
-  "evaluated_at": "2026-12-04T07:50:19Z",
+  "evaluated_at": "2026-12-04T20:43:09Z",
   "mode": "shadow",
   "service": "youtube",
-  "source_classified_at": "2026-12-04T07:50:19Z",
-  "source_content_hash": "a68500310cf49a1f68664618bfb2771f015e253a75f2a214894b4d4dc9dbbb53",
+  "source_classified_at": "2026-12-04T20:43:09Z",
+  "source_content_hash": "4a14927b3c4de0f137ffb52c06e79c69b3af0ee34f33d303fbd926e5043318ce",
   "version": 1
 }
