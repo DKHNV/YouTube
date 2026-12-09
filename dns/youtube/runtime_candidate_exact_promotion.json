@@ -352,6 +352,28 @@
       "state": "hold",
       "version": 1
     },
+    "07d0e73abef1f842001627a5b720807af321e1ec3b877c15964214006fe8b46f": {
+      "candidate_id": "07d0e73abef1f842001627a5b720807af321e1ec3b877c15964214006fe8b46f",
+      "criteria": {
+        "enabled": true
+      },
+      "evidence": {
+        "classification_decision": "observed",
+        "classification_reported_exact_dns_present": false,
+        "classification_reported_policy_excluded": false,
+        "exact_dns_present": false,
+        "exact_dns_status": null,
+        "feed_present": true,
+        "maturity_state": null,
+        "policy_excluded": false,
+        "policy_rule": null
+      },
+      "hostname": "rr3---sn-4g5e6nze.googlevideo.com",
+      "mode": "shadow",
+      "reason": "exact_promotion_not_candidate",
+      "state": "hold",
+      "version": 1
+    },
     "07e331fbe7f561810603f576abdccf87e66e6f1f209df4cae63c28b69a2c16b1": {
       "candidate_id": "07e331fbe7f561810603f576abdccf87e66e6f1f209df4cae63c28b69a2c16b1",
       "criteria": {
@@ -635,6 +657,28 @@
       "hostname": "rr1---sn-2oi5h5-5j.googlevideo.com",
       "mode": "shadow",
       "reason": "exact_promotion_exact_dns_existing",
+      "state": "hold",
+      "version": 1
+    },
+    "10774ea19ad88bb1a115df5f819b9a58f9e5b37512193f5bcc2d6613af84d799": {
+      "candidate_id": "10774ea19ad88bb1a115df5f819b9a58f9e5b37512193f5bcc2d6613af84d799",
+      "criteria": {
+        "enabled": true
+      },
+      "evidence": {
+        "classification_decision": "observed",
+        "classification_reported_exact_dns_present": false,
+        "classification_reported_policy_excluded": false,
+        "exact_dns_present": false,
+        "exact_dns_status": null,
+        "feed_present": true,
+        "maturity_state": null,
+        "policy_excluded": false,
+        "policy_rule": null
+      },
+      "hostname": "rr3---sn-aj4g55-jj.googlevideo.com",
+      "mode": "shadow",
+      "reason": "exact_promotion_not_candidate",
       "state": "hold",
       "version": 1
     },
@@ -7150,6 +7194,28 @@
       "state": "hold",
       "version": 1
     },
+    "79fb1dbb877499967392cbcd4ca8f86415154480b5c7eb908b2399031b93383b": {
+      "candidate_id": "79fb1dbb877499967392cbcd4ca8f86415154480b5c7eb908b2399031b93383b",
+      "criteria": {
+        "enabled": true
+      },
+      "evidence": {
+        "classification_decision": "observed",
+        "classification_reported_exact_dns_present": false,
+        "classification_reported_policy_excluded": false,
+        "exact_dns_present": false,
+        "exact_dns_status": null,
+        "feed_present": true,
+        "maturity_state": null,
+        "policy_excluded": false,
+        "policy_rule": null
+      },
+      "hostname": "rr2---sn-ajh0j5-5x.googlevideo.com",
+      "mode": "shadow",
+      "reason": "exact_promotion_not_candidate",
+      "state": "hold",
+      "version": 1
+    },
     "7a90719388fa5de17f1a6cd811296e2080103330fbaf02645f40d361393c9733": {
       "candidate_id": "7a90719388fa5de17f1a6cd811296e2080103330fbaf02645f40d361393c9733",
       "criteria": {
@@ -12134,14 +12200,14 @@
         "exact_dns_present": false,
         "exact_dns_status": null,
         "feed_present": true,
-        "maturity_state": "tracking",
+        "maturity_state": "ready",
         "policy_excluded": false,
         "policy_rule": null
       },
       "hostname": "rr4---sn-oj5hn5-5a.googlevideo.com",
       "mode": "shadow",
-      "reason": "exact_promotion_maturity_not_ready",
-      "state": "hold",
+      "reason": "exact_promotion_eligible",
+      "state": "eligible",
       "version": 1
     },
     "d203f8a5f0099ba296e0ce448dcac56a6a95b27c09548bfd67ca316515daad80": {
@@ -14566,13 +14632,13 @@
     }
   },
   "counts": {
-    "eligible": 0,
-    "hold": 662
+    "eligible": 1,
+    "hold": 664
   },
-  "evaluated_at": "2026-12-08T18:09:24Z",
+  "evaluated_at": "2026-12-09T03:42:48Z",
   "mode": "shadow",
   "service": "youtube",
-  "source_classified_at": "2026-12-08T18:09:24Z",
-  "source_content_hash": "40a5eb143f9a5559ddb07651b68f17aed804bec0eeb49188d85faee910b41460",
+  "source_classified_at": "2026-12-09T03:42:48Z",
+  "source_content_hash": "f97bc0c341c2af6d96da7c3a895a81bab10a5cddf6554c2bd349af6736a9e11d",
   "version": 1
 }
