@@ -1,13 +1,13 @@
 # Youtube DNS Maintenance Report
 
-Generated: `2026-12-09T03:42:48Z`
+Generated: `2026-12-09T20:43:00Z`
 
 ## DNS lifecycle
 
 | State | Hosts |
 |---|---:|
-| Active | 266 |
-| Pending | 1 |
+| Active | 267 |
+| Pending | 0 |
 | Suspect | 0 |
 | Quarantine | 12 |
 | Excluded | 0 |
@@ -17,7 +17,7 @@ Generated: `2026-12-09T03:42:48Z`
 
 | State | Hosts |
 |---|---:|
-| Alive | 266 |
+| Alive | 267 |
 | Unknown | 0 |
 | Suspect | 0 |
 | Dead | 0 |
@@ -26,27 +26,24 @@ Generated: `2026-12-09T03:42:48Z`
 
 The score is based on measured HTTPS/TLS checks within the configured calendar-day window. SKIPPED observations are excluded.
 
-Measured hosts: **266**
+Measured hosts: **267**
 Average stability: **99.8%**
 
 ## Current HTTPS/TLS failures
 
 | Type | Hosts |
 |---|---:|
-| REFUSED | 4 |
+| TIMEOUT | 1 |
 
 ### Failure details
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `rr1---sn-gxuo03g-3c2z.googlevideo.com` | alive | `2026-12-09T03:42:48Z` | 1 | REFUSED | 87.245.220.140 | 95.8 | 24 |
-| `rr2---sn-gxuo03g-3c2z.googlevideo.com` | alive | `2026-12-09T03:42:48Z` | 1 | REFUSED | 87.245.220.141 | 95.8 | 24 |
-| `rr3---sn-gxuo03g-3c2z.googlevideo.com` | alive | `2026-12-09T03:42:48Z` | 1 | REFUSED | 87.245.220.142 | 95.8 | 24 |
-| `rr4---sn-gxuo03g-3c2z.googlevideo.com` | alive | `2026-12-09T03:42:48Z` | 1 | REFUSED | 87.245.220.143 | 95.8 | 24 |
+| `rr6---sn-4pvgq-gv8e.googlevideo.com` | alive | `2026-12-09T20:43:00Z` | 1 | TIMEOUT | 80.77.169.209 | 68.4 | 19 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-09T03:42:48Z`
+Discovery state updated: `2026-12-09T20:43:00Z`
 
 ## Notes
 
