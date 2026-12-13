@@ -1,23 +1,23 @@
 # Youtube DNS Maintenance Report
 
-Generated: `2026-12-12T21:59:12Z`
+Generated: `2026-12-13T13:15:38Z`
 
 ## DNS lifecycle
 
 | State | Hosts |
 |---|---:|
-| Active | 281 |
-| Pending | 5 |
+| Active | 286 |
+| Pending | 4 |
 | Suspect | 0 |
-| Quarantine | 9 |
+| Quarantine | 7 |
 | Excluded | 0 |
-| Expired | 5 |
+| Expired | 7 |
 
 ## HTTPS/TLS observation
 
 | State | Hosts |
 |---|---:|
-| Alive | 281 |
+| Alive | 286 |
 | Unknown | 0 |
 | Suspect | 0 |
 | Dead | 0 |
@@ -26,7 +26,7 @@ Generated: `2026-12-12T21:59:12Z`
 
 The score is based on measured HTTPS/TLS checks within the configured calendar-day window. SKIPPED observations are excluded.
 
-Measured hosts: **281**
+Measured hosts: **286**
 Average stability: **99.8%**
 
 ## Current HTTPS/TLS failures
@@ -39,11 +39,11 @@ Average stability: **99.8%**
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `rr6---sn-4pvgq-gv8e.googlevideo.com` | alive | `2026-12-12T21:59:12Z` | 1 | TIMEOUT | 80.77.169.209 | 61.9 | 21 |
+| `rr6---sn-4pvgq-gv8e.googlevideo.com` | alive | `2026-12-12T21:59:12Z` | 2 | TIMEOUT | 80.77.169.209 | 57.1 | 21 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-12T21:59:12Z`
+Discovery state updated: `2026-12-13T13:15:38Z`
 
 ## Notes
 
