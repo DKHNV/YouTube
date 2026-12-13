@@ -14,7 +14,6 @@ add list=youtube address=74.125.110.0/23 comment=youtube
 add list=youtube address=74.125.131.0/24 comment=youtube
 add list=youtube address=74.125.153.0/24 comment=youtube
 add list=youtube address=74.125.172.0/23 comment=youtube
-add list=youtube address=74.125.174.0/24 comment=youtube
 add list=youtube address=74.125.205.0/24 comment=youtube
 add list=youtube address=80.77.169.0/24 comment=youtube
 add list=youtube address=87.245.216.0/24 comment=youtube
@@ -34,11 +33,10 @@ add list=youtube address=172.217.20.0/24 comment=youtube
 add list=youtube address=172.217.112.0/22 comment=youtube
 add list=youtube address=172.217.116.0/22 comment=youtube
 add list=youtube address=172.217.132.0/23 comment=youtube
-add list=youtube address=172.253.130.0/24 comment=youtube
 add list=youtube address=172.253.152.0/24 comment=youtube
 add list=youtube address=173.194.5.0/24 comment=youtube
+add list=youtube address=173.194.15.0/24 comment=youtube
 add list=youtube address=173.194.18.0/23 comment=youtube
-add list=youtube address=173.194.48.0/24 comment=youtube
 add list=youtube address=173.194.73.0/24 comment=youtube
 add list=youtube address=173.194.129.0/24 comment=youtube
 add list=youtube address=173.194.151.0/24 comment=youtube
@@ -46,9 +44,8 @@ add list=youtube address=173.194.153.0/24 comment=youtube
 add list=youtube address=173.194.160.0/24 comment=youtube
 add list=youtube address=173.194.163.0/24 comment=youtube
 add list=youtube address=173.194.164.0/24 comment=youtube
-add list=youtube address=173.194.183.0/24 comment=youtube
 add list=youtube address=173.194.188.0/24 comment=youtube
-add list=youtube address=173.194.220.0/23 comment=youtube
+add list=youtube address=173.194.221.0/24 comment=youtube
 add list=youtube address=173.194.222.0/24 comment=youtube
 add list=youtube address=192.178.40.0/23 comment=youtube
 add list=youtube address=209.85.226.0/24 comment=youtube
