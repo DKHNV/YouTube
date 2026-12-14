@@ -1,13 +1,13 @@
 # Youtube DNS Maintenance Report
 
-Generated: `2026-12-13T13:15:38Z`
+Generated: `2026-12-14T07:45:22Z`
 
 ## DNS lifecycle
 
 | State | Hosts |
 |---|---:|
-| Active | 286 |
-| Pending | 4 |
+| Active | 290 |
+| Pending | 1 |
 | Suspect | 0 |
 | Quarantine | 7 |
 | Excluded | 0 |
@@ -17,7 +17,7 @@ Generated: `2026-12-13T13:15:38Z`
 
 | State | Hosts |
 |---|---:|
-| Alive | 286 |
+| Alive | 290 |
 | Unknown | 0 |
 | Suspect | 0 |
 | Dead | 0 |
@@ -26,24 +26,16 @@ Generated: `2026-12-13T13:15:38Z`
 
 The score is based on measured HTTPS/TLS checks within the configured calendar-day window. SKIPPED observations are excluded.
 
-Measured hosts: **286**
+Measured hosts: **290**
 Average stability: **99.8%**
 
 ## Current HTTPS/TLS failures
 
-| Type | Hosts |
-|---|---:|
-| TIMEOUT | 1 |
-
-### Failure details
-
-| Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
-|---|---|---|---:|---|---|---:|---:|
-| `rr6---sn-4pvgq-gv8e.googlevideo.com` | alive | `2026-12-12T21:59:12Z` | 2 | TIMEOUT | 80.77.169.209 | 57.1 | 21 |
+No current HTTPS/TLS failures.
 
 ## Discovery
 
-Discovery state updated: `2026-12-13T13:15:38Z`
+Discovery state updated: `2026-12-14T07:45:22Z`
 
 ## Notes
 
