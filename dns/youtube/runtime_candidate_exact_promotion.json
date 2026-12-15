@@ -980,14 +980,14 @@
         "exact_dns_present": false,
         "exact_dns_status": null,
         "feed_present": true,
-        "maturity_state": "tracking",
+        "maturity_state": "ready",
         "policy_excluded": false,
         "policy_rule": null
       },
       "hostname": "rr1---sn-5hnekn7d.googlevideo.com",
       "mode": "shadow",
-      "reason": "exact_promotion_maturity_not_ready",
-      "state": "hold",
+      "reason": "exact_promotion_eligible",
+      "state": "eligible",
       "version": 1
     },
     "13ab1f3979281b4ccf3ce65c8a77844cc6f7b2a08058507a08cb2dd10cb0162d": {
@@ -1904,14 +1904,14 @@
         "exact_dns_present": false,
         "exact_dns_status": null,
         "feed_present": true,
-        "maturity_state": "tracking",
+        "maturity_state": "ready",
         "policy_excluded": false,
         "policy_rule": null
       },
       "hostname": "rr5---sn-u1i5h5-5q.googlevideo.com",
       "mode": "shadow",
-      "reason": "exact_promotion_maturity_not_ready",
-      "state": "hold",
+      "reason": "exact_promotion_eligible",
+      "state": "eligible",
       "version": 1
     },
     "223e804c1498b4c742032c6a4e462a7b489691978223bafcbf02738ff4ee3a65": {
@@ -4175,6 +4175,28 @@
         "policy_rule": null
       },
       "hostname": "rr1---sn-o097znse.googlevideo.com",
+      "mode": "shadow",
+      "reason": "exact_promotion_not_candidate",
+      "state": "hold",
+      "version": 1
+    },
+    "46833bbc117173951655102beb913d5544af96c2f4350cea9d02645213e9d6a1": {
+      "candidate_id": "46833bbc117173951655102beb913d5544af96c2f4350cea9d02645213e9d6a1",
+      "criteria": {
+        "enabled": true
+      },
+      "evidence": {
+        "classification_decision": "observed",
+        "classification_reported_exact_dns_present": false,
+        "classification_reported_policy_excluded": false,
+        "exact_dns_present": false,
+        "exact_dns_status": null,
+        "feed_present": true,
+        "maturity_state": null,
+        "policy_excluded": false,
+        "policy_rule": null
+      },
+      "hostname": "rr2---sn-q0cedn7s.googlevideo.com",
       "mode": "shadow",
       "reason": "exact_promotion_not_candidate",
       "state": "hold",
@@ -8058,20 +8080,20 @@
         "enabled": true
       },
       "evidence": {
-        "classification_decision": "candidate",
-        "classification_reported_exact_dns_present": false,
+        "classification_decision": "observe_only",
+        "classification_reported_exact_dns_present": true,
         "classification_reported_policy_excluded": false,
-        "exact_dns_present": false,
-        "exact_dns_status": null,
+        "exact_dns_present": true,
+        "exact_dns_status": "active",
         "feed_present": true,
-        "maturity_state": "ready",
+        "maturity_state": null,
         "policy_excluded": false,
         "policy_rule": null
       },
       "hostname": "rr5---sn-i5heen7z.googlevideo.com",
       "mode": "shadow",
-      "reason": "exact_promotion_eligible",
-      "state": "eligible",
+      "reason": "exact_promotion_exact_dns_existing",
+      "state": "hold",
       "version": 1
     },
     "869fba0d7edc06a8f0c47a67d96e7996a280b91655b44dbf52d2d0c02438f288": {
@@ -9017,6 +9039,28 @@
       "hostname": "rr5---sn-u125g5-5b.googlevideo.com",
       "mode": "shadow",
       "reason": "exact_promotion_maturity_not_ready",
+      "state": "hold",
+      "version": 1
+    },
+    "985030d603a7a8ba09fc4783316cff91a35811555429e501eea41255fc042821": {
+      "candidate_id": "985030d603a7a8ba09fc4783316cff91a35811555429e501eea41255fc042821",
+      "criteria": {
+        "enabled": true
+      },
+      "evidence": {
+        "classification_decision": "observed",
+        "classification_reported_exact_dns_present": false,
+        "classification_reported_policy_excluded": false,
+        "exact_dns_present": false,
+        "exact_dns_status": null,
+        "feed_present": true,
+        "maturity_state": null,
+        "policy_excluded": false,
+        "policy_rule": null
+      },
+      "hostname": "eligibility-panelresearch.googlevideo.com",
+      "mode": "shadow",
+      "reason": "exact_promotion_not_candidate",
       "state": "hold",
       "version": 1
     },
@@ -12398,14 +12442,14 @@
         "exact_dns_present": false,
         "exact_dns_status": null,
         "feed_present": true,
-        "maturity_state": "tracking",
+        "maturity_state": "ready",
         "policy_excluded": false,
         "policy_rule": null
       },
       "hostname": "accounts.youtube.com",
       "mode": "shadow",
-      "reason": "exact_promotion_maturity_not_ready",
-      "state": "hold",
+      "reason": "exact_promotion_eligible",
+      "state": "eligible",
       "version": 1
     },
     "d02c7371bdfbc13fd4ba5d02128a13ce4b2dd453a7dd278a01de6511563b446b": {
@@ -13640,6 +13684,28 @@
       "state": "hold",
       "version": 1
     },
+    "e49d176538857637ffc24426a04925e8c17785d15bb10b74d527fa8debcfaf40": {
+      "candidate_id": "e49d176538857637ffc24426a04925e8c17785d15bb10b74d527fa8debcfaf40",
+      "criteria": {
+        "enabled": true
+      },
+      "evidence": {
+        "classification_decision": "observed",
+        "classification_reported_exact_dns_present": false,
+        "classification_reported_policy_excluded": false,
+        "exact_dns_present": false,
+        "exact_dns_status": null,
+        "feed_present": true,
+        "maturity_state": null,
+        "policy_excluded": false,
+        "policy_rule": null
+      },
+      "hostname": "rr2---sn-ajq0cc-5q.googlevideo.com",
+      "mode": "shadow",
+      "reason": "exact_promotion_not_candidate",
+      "state": "hold",
+      "version": 1
+    },
     "e4b97ff1f738bfa0d3bf49553bd7140b5527b8d3b0ddc995e1658e4b72a94294": {
       "candidate_id": "e4b97ff1f738bfa0d3bf49553bd7140b5527b8d3b0ddc995e1658e4b72a94294",
       "criteria": {
@@ -13855,6 +13921,28 @@
         "policy_rule": null
       },
       "hostname": "r1---sn-oj5hn5-59.googlevideo.com",
+      "mode": "shadow",
+      "reason": "exact_promotion_not_candidate",
+      "state": "hold",
+      "version": 1
+    },
+    "e75bc0ffbc3e3d1dc973ddf70090813098f7030e2ccde86e40c5740aa4bcff04": {
+      "candidate_id": "e75bc0ffbc3e3d1dc973ddf70090813098f7030e2ccde86e40c5740aa4bcff04",
+      "criteria": {
+        "enabled": true
+      },
+      "evidence": {
+        "classification_decision": "observed",
+        "classification_reported_exact_dns_present": false,
+        "classification_reported_policy_excluded": false,
+        "exact_dns_present": false,
+        "exact_dns_status": null,
+        "feed_present": true,
+        "maturity_state": null,
+        "policy_excluded": false,
+        "policy_rule": null
+      },
+      "hostname": "s.ytimg.com",
       "mode": "shadow",
       "reason": "exact_promotion_not_candidate",
       "state": "hold",
@@ -15028,13 +15116,13 @@
     }
   },
   "counts": {
-    "eligible": 1,
-    "hold": 682
+    "eligible": 3,
+    "hold": 684
   },
-  "evaluated_at": "2026-12-14T07:45:22Z",
+  "evaluated_at": "2026-12-15T09:59:17Z",
   "mode": "shadow",
   "service": "youtube",
-  "source_classified_at": "2026-12-14T07:45:22Z",
-  "source_content_hash": "4360fceddcc305b2b3e95af5d40936da2af948842e8108d9c8ce2548fe34537a",
+  "source_classified_at": "2026-12-15T09:59:17Z",
+  "source_content_hash": "af52ad4ca223c8de81649ff622fdb9088d7c253ec55056f990db23732a3802f7",
   "version": 1
 }
