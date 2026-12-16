@@ -11688,20 +11688,20 @@
         "enabled": true
       },
       "evidence": {
-        "classification_decision": "candidate",
-        "classification_reported_exact_dns_present": false,
+        "classification_decision": "observe_only",
+        "classification_reported_exact_dns_present": true,
         "classification_reported_policy_excluded": false,
-        "exact_dns_present": false,
-        "exact_dns_status": null,
+        "exact_dns_present": true,
+        "exact_dns_status": "active",
         "feed_present": true,
-        "maturity_state": "ready",
+        "maturity_state": null,
         "policy_excluded": false,
         "policy_rule": null
       },
       "hostname": "rr4---sn-5goeen7y.googlevideo.com",
       "mode": "shadow",
-      "reason": "exact_promotion_eligible",
-      "state": "eligible",
+      "reason": "exact_promotion_exact_dns_existing",
+      "state": "hold",
       "version": 1
     },
     "c27cb0642c328f78c84db7c90d4192c0c1b2e43823c1ed1f0341a95eee1d0507": {
@@ -13910,20 +13910,20 @@
         "enabled": true
       },
       "evidence": {
-        "classification_decision": "candidate",
-        "classification_reported_exact_dns_present": false,
+        "classification_decision": "observe_only",
+        "classification_reported_exact_dns_present": true,
         "classification_reported_policy_excluded": false,
-        "exact_dns_present": false,
-        "exact_dns_status": null,
+        "exact_dns_present": true,
+        "exact_dns_status": "active",
         "feed_present": true,
-        "maturity_state": "ready",
+        "maturity_state": null,
         "policy_excluded": false,
         "policy_rule": null
       },
       "hostname": "rr2---sn-2oi5h5-5j.googlevideo.com",
       "mode": "shadow",
-      "reason": "exact_promotion_eligible",
-      "state": "eligible",
+      "reason": "exact_promotion_exact_dns_existing",
+      "state": "hold",
       "version": 1
     },
     "e6990285434eb8f9832d4772ac99681f753b1bb4f1eaf5183f5ac9740852e575": {
@@ -15160,13 +15160,13 @@
     }
   },
   "counts": {
-    "eligible": 2,
-    "hold": 687
+    "eligible": 0,
+    "hold": 689
   },
-  "evaluated_at": "2026-12-16T05:53:03Z",
+  "evaluated_at": "2026-12-16T17:04:32Z",
   "mode": "shadow",
   "service": "youtube",
-  "source_classified_at": "2026-12-16T05:53:03Z",
-  "source_content_hash": "eb67bd788b6a286e495cea9ed010dd99d246d0bda57895c76d7bbbc0a21d7139",
+  "source_classified_at": "2026-12-16T17:04:32Z",
+  "source_content_hash": "9bd7e28d108197c9c154fabefea186987da4d123befd27964380cec78bba367e",
   "version": 1
 }
