@@ -8212,19 +8212,19 @@
         "enabled": true
       },
       "evidence": {
-        "classification_decision": "observed",
+        "classification_decision": "candidate",
         "classification_reported_exact_dns_present": false,
         "classification_reported_policy_excluded": false,
         "exact_dns_present": false,
         "exact_dns_status": null,
         "feed_present": true,
-        "maturity_state": null,
+        "maturity_state": "tracking",
         "policy_excluded": false,
         "policy_rule": null
       },
       "hostname": "rr4---sn-5hne6nsr.googlevideo.com",
       "mode": "shadow",
-      "reason": "exact_promotion_not_candidate",
+      "reason": "exact_promotion_maturity_not_ready",
       "state": "hold",
       "version": 1
     },
@@ -14388,6 +14388,28 @@
       "state": "hold",
       "version": 1
     },
+    "eca72443aaf753e30357b56ee28ad731eb4d2aafc7b26fee6ccb96a26477a498": {
+      "candidate_id": "eca72443aaf753e30357b56ee28ad731eb4d2aafc7b26fee6ccb96a26477a498",
+      "criteria": {
+        "enabled": true
+      },
+      "evidence": {
+        "classification_decision": "observed",
+        "classification_reported_exact_dns_present": false,
+        "classification_reported_policy_excluded": false,
+        "exact_dns_present": false,
+        "exact_dns_status": null,
+        "feed_present": true,
+        "maturity_state": null,
+        "policy_excluded": false,
+        "policy_rule": null
+      },
+      "hostname": "rr1---sn-oj5hn5-5v.googlevideo.com",
+      "mode": "shadow",
+      "reason": "exact_promotion_not_candidate",
+      "state": "hold",
+      "version": 1
+    },
     "ecae1c158f5ed207d1be1975e7f4ecd649d3dde28366f20474da609c0db84a11": {
       "candidate_id": "ecae1c158f5ed207d1be1975e7f4ecd649d3dde28366f20474da609c0db84a11",
       "criteria": {
@@ -15381,12 +15403,12 @@
   },
   "counts": {
     "eligible": 0,
-    "hold": 699
+    "hold": 700
   },
-  "evaluated_at": "2026-12-20T12:00:59Z",
+  "evaluated_at": "2026-12-20T17:15:01Z",
   "mode": "shadow",
   "service": "youtube",
-  "source_classified_at": "2026-12-20T12:00:59Z",
-  "source_content_hash": "96941f1f520d471d75b9282c9ecf5fb905b1972468cadcbcbc4575a7455ff483",
+  "source_classified_at": "2026-12-20T17:15:01Z",
+  "source_content_hash": "92261a9113c736d3397da7d06bfa249e8c3f7d0d1f24cb0cea212d76e97de05f",
   "version": 1
 }
