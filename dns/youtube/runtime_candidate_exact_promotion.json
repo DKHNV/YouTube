@@ -352,6 +352,28 @@
       "state": "hold",
       "version": 1
     },
+    "06fc35fa22125db323d45fb35e667bd97d21e82167dde62dd27d0449349b4e15": {
+      "candidate_id": "06fc35fa22125db323d45fb35e667bd97d21e82167dde62dd27d0449349b4e15",
+      "criteria": {
+        "enabled": true
+      },
+      "evidence": {
+        "classification_decision": "observed",
+        "classification_reported_exact_dns_present": false,
+        "classification_reported_policy_excluded": false,
+        "exact_dns_present": false,
+        "exact_dns_status": null,
+        "feed_present": true,
+        "maturity_state": null,
+        "policy_excluded": false,
+        "policy_rule": null
+      },
+      "hostname": "rr4---sn-u14g55-cp.googlevideo.com",
+      "mode": "shadow",
+      "reason": "exact_promotion_not_candidate",
+      "state": "hold",
+      "version": 1
+    },
     "07d0e73abef1f842001627a5b720807af321e1ec3b877c15964214006fe8b46f": {
       "candidate_id": "07d0e73abef1f842001627a5b720807af321e1ec3b877c15964214006fe8b46f",
       "criteria": {
@@ -15202,6 +15224,28 @@
       "state": "hold",
       "version": 1
     },
+    "fc865095f5e0541448e50542ac350eba18c9cd9335b751516537e0261dfdc8c7": {
+      "candidate_id": "fc865095f5e0541448e50542ac350eba18c9cd9335b751516537e0261dfdc8c7",
+      "criteria": {
+        "enabled": true
+      },
+      "evidence": {
+        "classification_decision": "observed",
+        "classification_reported_exact_dns_present": false,
+        "classification_reported_policy_excluded": false,
+        "exact_dns_present": false,
+        "exact_dns_status": null,
+        "feed_present": true,
+        "maturity_state": null,
+        "policy_excluded": false,
+        "policy_rule": null
+      },
+      "hostname": "r4---sn-aj5ua5-50.googlevideo.com",
+      "mode": "shadow",
+      "reason": "exact_promotion_not_candidate",
+      "state": "hold",
+      "version": 1
+    },
     "fcb28c0950586e04cdc7b17eb38defeb3e18c212e173889fb9f7f52b29b66823": {
       "candidate_id": "fcb28c0950586e04cdc7b17eb38defeb3e18c212e173889fb9f7f52b29b66823",
       "criteria": {
@@ -15425,12 +15469,12 @@
   },
   "counts": {
     "eligible": 0,
-    "hold": 701
+    "hold": 703
   },
-  "evaluated_at": "2026-12-24T05:56:13Z",
+  "evaluated_at": "2026-12-24T13:42:22Z",
   "mode": "shadow",
   "service": "youtube",
-  "source_classified_at": "2026-12-24T05:56:13Z",
-  "source_content_hash": "d5c0177fe3c51a6c9d3bb511fe1553e745bc659e9a401476559ee42d7a80e7e1",
+  "source_classified_at": "2026-12-24T13:42:22Z",
+  "source_content_hash": "8af2e8c580ff91e1d04f951e47deed0476af04bd9cce283f6eb7b0d63d1ed391",
   "version": 1
 }
