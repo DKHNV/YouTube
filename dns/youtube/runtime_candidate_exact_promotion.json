@@ -6958,19 +6958,19 @@
         "enabled": true
       },
       "evidence": {
-        "classification_decision": "observed",
+        "classification_decision": "candidate",
         "classification_reported_exact_dns_present": false,
         "classification_reported_policy_excluded": false,
         "exact_dns_present": false,
         "exact_dns_status": null,
         "feed_present": true,
-        "maturity_state": null,
+        "maturity_state": "tracking",
         "policy_excluded": false,
         "policy_rule": null
       },
       "hostname": "rr3---sn-5hnekn76.googlevideo.com",
       "mode": "shadow",
-      "reason": "exact_promotion_not_candidate",
+      "reason": "exact_promotion_maturity_not_ready",
       "state": "hold",
       "version": 1
     },
@@ -8841,6 +8841,28 @@
       "hostname": "www.youtube.com",
       "mode": "shadow",
       "reason": "exact_promotion_exact_dns_existing",
+      "state": "hold",
+      "version": 1
+    },
+    "9476ad1e089d80385a50806ea339554c7a35086ad21bef9b4a3289e20b7d772a": {
+      "candidate_id": "9476ad1e089d80385a50806ea339554c7a35086ad21bef9b4a3289e20b7d772a",
+      "criteria": {
+        "enabled": true
+      },
+      "evidence": {
+        "classification_decision": "observed",
+        "classification_reported_exact_dns_present": false,
+        "classification_reported_policy_excluded": false,
+        "exact_dns_present": false,
+        "exact_dns_status": null,
+        "feed_present": true,
+        "maturity_state": null,
+        "policy_excluded": false,
+        "policy_rule": null
+      },
+      "hostname": "rr1---sn-vgqsrnzd.googlevideo.com",
+      "mode": "shadow",
+      "reason": "exact_promotion_not_candidate",
       "state": "hold",
       "version": 1
     },
@@ -15469,12 +15491,12 @@
   },
   "counts": {
     "eligible": 0,
-    "hold": 703
+    "hold": 704
   },
-  "evaluated_at": "2026-12-25T13:35:27Z",
+  "evaluated_at": "2026-12-25T22:47:16Z",
   "mode": "shadow",
   "service": "youtube",
-  "source_classified_at": "2026-12-25T13:35:27Z",
-  "source_content_hash": "d44eaa2394866934ae8796cfd34ce5a7ce7d10dc763ca938cc4295a91f9a1f30",
+  "source_classified_at": "2026-12-25T22:47:16Z",
+  "source_content_hash": "f477044d113d733bb8fde5da6f3cce1ec22217abf3555dc25f7946c3b236ceb4",
   "version": 1
 }
